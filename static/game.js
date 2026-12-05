@@ -276,7 +276,7 @@ function drawTree(animate = false) {
   view.style.setProperty("--layers", layers);
   // The remaining branches now fill one viewport. Fit that layout as the bars reflow.
   if (animate && treeZoom > 1 && (root.columns !== previousColumns || layers !== previousLayers)) {
-    fitBranch(root.bar, root.columns, root.columns);
+    fitFullTree();
   }
   fitBarLabels();
   $("tree-note").textContent = graphGuide;
@@ -293,6 +293,10 @@ function setTreeScale(value, updateLabels = true) {
   $("zoom-in").disabled = treeZoom === maxZoom;
   $("tree-reset").disabled = treeZoom === 1;
   if (updateLabels) fitBarLabels();
+}
+
+function fitFullTree() {
+  if (politicalRoot.bar) fitBranch(politicalRoot.bar, politicalRoot.columns, politicalRoot.columns);
 }
 
 function resetTreeView() {
@@ -365,7 +369,7 @@ view.addEventListener("keydown", event => {
   switch (event.key) {
     case "+": case "=": zoomAt(treeZoom * 2); break;
     case "-": zoomAt(treeZoom / 2); break;
-    case "Home": resetTreeView(); break;
+    case "Home": fitFullTree(); break;
     case "ArrowLeft": view.scrollLeft -= step; break;
     case "ArrowRight": view.scrollLeft += step; break;
     case "ArrowUp": view.scrollTop -= 48; break;
@@ -866,7 +870,7 @@ new ResizeObserver(() => {
   if (!branchFrame) fitBarLabels();
 }).observe(view);
 $("tree-reset").addEventListener("click", () => {
-  resetTreeView();
+  fitFullTree();
   view.focus({preventScroll: true});
 });
 $("zoom-in").addEventListener("click", () => zoomAt(treeZoom * 2));
