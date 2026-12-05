@@ -2207,7 +2207,9 @@
     "goals": [
       "Ecological protection"
     ],
-    "roots": []
+    "roots": [
+      "Industrial Revolution"
+    ]
   },
   {
     "id": "deep-ecology",
@@ -2807,7 +2809,9 @@
       "Racial equality",
       "Equal rights"
     ],
-    "roots": []
+    "roots": [
+      "Decolonization"
+    ]
   },
   {
     "id": "libertarianism",

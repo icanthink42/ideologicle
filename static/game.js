@@ -8,7 +8,7 @@ const view = $("tree-view");
 const graph = $("tree");
 const hideEliminated = $("hide-eliminated");
 const filterKey = "ideologicle.hideEliminated";
-try { hideEliminated.checked = localStorage.getItem(filterKey) === "true"; } catch { /* Optional preference. */ }
+try { hideEliminated.checked = localStorage.getItem(filterKey) !== "false"; } catch { /* Optional preference. */ }
 const maxZoom = 128;
 let treeZoom = 1;
 let nodes, setup, puzzle, storageKey, guesses = [], result = { rows: [], answer: null };
