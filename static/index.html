@@ -111,20 +111,32 @@
     <p id="guide-description"></p>
     <div id="guide-values"></div>
   </dialog>
-  <dialog id="help" aria-labelledby="help-title"><div class="dialog-head"><h2 id="help-title">How to play</h2><form method="dialog"><button class="close" aria-label="Close instructions">×</button></form></div>
-    <p>Find the hidden ideology in six guesses. Select a tree bar or enter a name to see its image and description. To submit your selection, press <strong>Guess</strong>. Both broad families like socialism and specific movements like Maoism can be answers.</p>
-    <h3>Follow the tree</h3>
-    <p id="tree-instructions">Scroll or pinch over the tree to zoom around a point. Drag to pan, or focus the tree and use the arrow keys. The + and − keys zoom, and Home fits the full tree.</p>
-    <p>Each layer goes one level deeper. A bar spans the branches beneath it. Select a branch to zoom in, or select a higher bar to zoom back out. A check marks a shared path and a gray bar with a cross marks a ruled-out branch.</p>
-    <p>Hide eliminated removes branches ruled out by your tree clues from the graph and search. Ancestors stay visible so you can follow the remaining paths.</p>
-    <p><strong>Go narrower</strong> means the answer sits below your guess. <strong>Go broader</strong> means one of its ancestors is the answer. <strong>Switch branch</strong> means the answer is elsewhere in the tree.</p>
-    <p>Guess liberalism to test its whole family. If the answer is social liberalism, you’ll get “Go deeper.” Guess classical liberalism instead and you’ll get “Switch branch,” leaving its sibling branches in play.</p>
-    <h3>Read the clues</h3>
-    <p><strong>Emergence</strong> compares historical periods. Earlier and later point toward the answer. Overlapping ranges count as a match. The timeline uses a linear year scale. It starts gray. After a guess, green spans the earliest to latest years among periods that fit every emergence clue. The span includes gaps between those periods. Red falls outside that window. Tap the timeline or use the arrow keys to inspect a year.</p>
-    <p><strong>Origin</strong> compares the recorded places where each movement emerged, then their wider regions. Some movements have several places of origin.</p>
-    <p><strong>Extremism</strong> compares the movements’ positions on political violence. The game uses three categories. A movement can advocate political violence, reject it as a principle, or have no single stated position. Each guess shows whether its category matches the answer.</p>
-    <p><strong>Method</strong> compares how movements pursue change. <strong>Goal</strong> compares what they seek to achieve. Each tile names one shared tag or shows “No overlap.” Tap it to see all the tags recorded for your guess and every match.</p>
-    <p><strong>Roots</strong> compares major historical currents. Each ideology keeps its own roots and inherits every root along its tree path. For example, Romanticism flows from Fascism through Nazism to Neo-Nazism. An ideology can draw on an earlier current or develop in reaction to it. A match names one shared influence. Tap it to see all matches. “Unclear” means at least one entry lacks a documented root.</p>
-    <p class="help-foot">Daily resets at midnight Pacific. Endless shuffles the catalog into six-guess rounds. Each entry has one path for scoring.</p>
+  <dialog id="help" aria-labelledby="help-title">
+    <div class="dialog-head"><h2 id="help-title" tabindex="-1" autofocus>How to play</h2><form method="dialog"><button class="close" aria-label="Close instructions">×</button></form></div>
+    <p class="help-intro">Find the mystery ideology in six guesses.</p>
+    <ul class="help-rules">
+      <li>Search by name or select a bar in the tree to preview an ideology. Press <strong>Guess</strong> to use a turn. A whole family or any of its branches can be the answer.</li>
+      <li class="help-touch">Tap a clue square to read its result. Tap a column heading to see the possible clues.</li>
+      <li class="help-pointer">Hover over a clue square or focus it with Tab to read its result. Select a column heading to see the possible clues.</li>
+    </ul>
+    <h3>Example guess <span>Socialism</span></h3>
+    <p>If the answer were <strong>Maoism</strong>, you’d see these clues:</p>
+    <dl class="help-examples">
+      <dt><span class="help-tile direction" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/clue-icons.svg#arrow-down"></use></svg><span>Go deeper</span></span>Tree</dt>
+      <dd><strong>Stay in this branch.</strong> Maoism is below Socialism. A broad guess can narrow the whole tree.</dd>
+      <dt><span class="help-tile direction" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/clue-icons.svg#arrow-right"></use></svg><span>Later</span></span>Emergence</dt>
+      <dd><strong>Look later in time.</strong> The game dates Socialism to the early 19th century and Maoism to 1945.</dd>
+      <dt><span class="help-tile miss" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/clue-icons.svg#x"></use></svg><span>No overlap</span></span>Method</dt>
+      <dd><strong>Try a different method.</strong> The two movements share none of the game’s method tags.</dd>
+      <dt><span class="help-tile match" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/clue-icons.svg#check"></use></svg><span>Social ownership</span></span>Goal</dt>
+      <dd><strong>A shared goal.</strong> Both entries list social ownership. A green clue can connect different ideologies.</dd>
+    </dl>
+    <details class="help-more"><summary>Exploring the tree and timeline</summary>
+      <div id="tree-instructions"><p class="help-touch">Pinch the tree to zoom and drag with one finger to pan. Tap a family to zoom into its branches.</p>
+      <p class="help-pointer">Scroll over the tree to zoom and drag to pan. Click a family to zoom into its branches. With the tree focused, use + or − to zoom, the arrow keys to pan, and Home to fit the full tree.</p></div>
+      <p><strong>Go broader</strong> points to an ancestor of your guess. <strong>Switch branch</strong> rules out both the guessed subtree and its ancestors as answers. Turn on <strong>Hide eliminated</strong> to focus on the remaining branches.</p>
+      <p>The timeline starts gray. After a guess, green spans the earliest to latest dates still possible. Red marks years outside that window.</p>
+    </details>
+    <p class="help-foot">Daily resets at midnight Pacific. Endless gives you a fresh ideology after each round.</p>
   </dialog>
 </body></html>
