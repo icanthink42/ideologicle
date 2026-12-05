@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "liberalism",
+    "name": "Liberalism",
+    "parent": "politics",
+    "aliases": [
+      "Liberal thought",
+      "Political liberalism"
+    ],
+    "start": 1601,
+    "end": 1800,
+    "period": "17th–18th centuries",
+    "places": [
+      "England",
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Liberal thinkers made individual liberty and the justification of political authority central questions. Early strands developed through debates over consent, rights and toleration.",
+    "source": "https://plato.stanford.edu/entries/liberalism/",
+    "image": {
+      "caption": "The French Declaration of the Rights of Man and of the Citizen, adopted in 1789.",
+      "credit": "Musée Carnavalet, Paris",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "description": "Liberal thinkers ask what makes political authority legitimate and which freedoms individuals should be able to claim against it.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Advocacy"
+    ],
+    "goals": [
+      "Civil liberties",
+      "Limited government"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "classical-liberalism",
+    "name": "Classical liberalism",
+    "parent": "liberalism",
+    "aliases": [
+      "Classical liberal",
+      "Classical liberals"
+    ],
+    "start": 1689,
+    "end": 1800,
+    "period": "Late 17th–18th centuries",
+    "places": [
+      "England",
+      "Scotland",
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Classical liberals link individual freedom to limits on state power, private property and economic exchange. Locke and Smith were influential early thinkers.",
+    "source": "https://plato.stanford.edu/entries/liberalism/",
+    "image": {
+      "caption": "The Muir portrait of Adam Smith, the Scottish political economist.",
+      "credit": "Unidentified artist",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Classical liberals connect personal freedom with limits on state power, private property and freedom of exchange.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Advocacy"
+    ],
+    "goals": [
+      "Limited government",
+      "Free markets"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "social-liberalism",
+    "name": "Social liberalism",
+    "parent": "liberalism",
+    "aliases": [
+      "New liberalism",
+      "Welfare liberalism"
+    ],
+    "start": 1870,
+    "end": 1914,
+    "period": "c. 1870–1914",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "New Liberals such as T. H. Green and L. T. Hobhouse argued that social conditions shape people’s practical freedom. Their work supported a larger role for public provision.",
+    "source": "https://plato.stanford.edu/entries/liberalism/",
+    "image": {
+      "caption": "T. H. Green, a British philosopher who wrote about freedom and social obligation.",
+      "credit": "Pessimistic Idealism",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:T.H._Green.png",
+      "licenseUrl": ""
+    },
+    "description": "Social liberals argue that rights on paper mean little without the education, resources and opportunities people need to exercise them.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Public provision"
+    ],
+    "goals": [
+      "Civil liberties",
+      "Social welfare"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "socialism",
+    "name": "Socialism",
+    "parent": "politics",
+    "aliases": [
+      "Socialist",
+      "Socialists"
+    ],
+    "start": 1800,
+    "end": 1840,
+    "period": "Early 19th century",
+    "places": [
+      "France",
+      "England",
+      "Scotland"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Socialists advocate social control over productive resources. Early industrial-era movements proposed cooperatives and other forms of collective ownership.",
+    "source": "https://openstax.org/books/world-history-volume-2/pages/10-5-regulation-reform-and-revolutionary-ideologies",
+    "image": {
+      "caption": "Members of the Rochdale Pioneers, an early consumer cooperative, photographed in 1865.",
+      "credit": "Unidentified photographer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Rochdale_Society_of_Equitable_Pioneers_1865_photograph.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Socialists argue that people should have collective control over the resources they use to produce goods and services.",
+    "extremism": "unspecified",
+    "methods": [
+      "Labor organizing",
+      "Cooperation"
+    ],
+    "goals": [
+      "Social ownership",
+      "Economic equality"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "marxism",
+    "name": "Marxism",
+    "parent": "communism",
+    "aliases": [
+      "Marxist",
+      "Marxists"
+    ],
+    "start": 1840,
+    "end": 1849,
+    "period": "1840s",
+    "places": [
+      "Germany",
+      "France",
+      "Belgium",
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Karl Marx and Friedrich Engels developed a critique of capitalism centered on class relations and historical change. Their Communist Manifesto appeared in London in 1848.",
+    "source": "https://plato.stanford.edu/entries/marx/",
+    "image": {
+      "caption": "Karl Marx, coauthor of The Communist Manifesto.",
+      "credit": "John Jabez Edwin Mayall",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png",
+      "licenseUrl": ""
+    },
+    "description": "Marx and Engels examined how ownership of productive resources shapes class conflict and how those conflicts can change societies.",
+    "extremism": "unspecified",
+    "methods": [
+      "Labor organizing",
+      "Revolution"
+    ],
+    "goals": [
+      "Classless society",
+      "Social ownership"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "democratic-socialism",
+    "name": "Democratic socialism",
+    "parent": "socialism",
+    "aliases": [
+      "Democratic socialist",
+      "Democratic socialists"
+    ],
+    "start": 1850,
+    "end": 1900,
+    "period": "Late 19th century · European movements",
+    "places": [
+      "Germany",
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Democratic socialists seek a socialist economy alongside political democracy. Its European roots include nineteenth-century workers’ parties campaigning for universal suffrage.",
+    "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/social-democracy",
+    "image": {
+      "caption": "French socialist parliamentarian Jean Jaurès in 1904.",
+      "credit": "Nadar",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s,_1904,_by_Nadar.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Democratic socialists seek collective control of the economy alongside political democracy and universal suffrage.",
+    "extremism": "unspecified",
+    "methods": [
+      "Elections",
+      "Legislation",
+      "Labor organizing"
+    ],
+    "goals": [
+      "Social ownership",
+      "Democracy"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "fabianism",
+    "name": "Fabianism",
+    "parent": "democratic-socialism",
+    "aliases": [
+      "Fabian socialism",
+      "Fabian",
+      "Fabians"
+    ],
+    "start": 1884,
+    "end": 1884,
+    "period": "1884",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "The Fabian Society formed in London. Its members sought gradual political change through research, public debate and legislation.",
+    "source": "https://fabians.org.uk/about-us/our-history/",
+    "image": {
+      "caption": "Beatrice Webb, a social researcher and member of the Fabian Society.",
+      "credit": "Elliott & Fry",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:BeatriceWebb.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Fabians pursue social ownership through research, public debate and gradual legislative reform.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Research"
+    ],
+    "goals": [
+      "Social ownership",
+      "Economic equality"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "christian-socialism",
+    "name": "Christian socialism",
+    "parent": "socialism",
+    "aliases": [
+      "Christian socialist",
+      "Christian socialists"
+    ],
+    "start": 1848,
+    "end": 1850,
+    "period": "1848–1850 · British movement",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Christian socialists draw on Christian teaching to argue for economic cooperation and social equality. F. D. Maurice and his associates organized an early British movement.",
+    "source": "https://www.victorianweb.org/history/socialism/christiansocialism.html",
+    "image": {
+      "caption": "F. D. Maurice, who helped organize the British Christian socialist movement.",
+      "credit": "Acabashi, photographic restoration",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frederick_Denison_Maurice._Portrait_c1865.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "description": "Christian socialists draw on Christian teaching to argue for economic cooperation and social equality.",
+    "extremism": "unspecified",
+    "methods": [
+      "Cooperation",
+      "Advocacy"
+    ],
+    "goals": [
+      "Economic equality",
+      "Social ownership"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "utopian-socialism",
+    "name": "Utopian socialism",
+    "parent": "socialism",
+    "aliases": [
+      "Utopian socialist",
+      "Utopian socialists"
+    ],
+    "start": 1800,
+    "end": 1840,
+    "period": "Early 19th century",
+    "places": [
+      "France",
+      "England",
+      "Scotland"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Thinkers such as Charles Fourier and Robert Owen proposed new ways of organizing work and everyday life. Some supporters founded experimental cooperative communities.",
+    "source": "https://openstax.org/books/world-history-volume-2/pages/10-5-regulation-reform-and-revolutionary-ideologies",
+    "image": {
+      "caption": "A proposed design for Robert Owen’s cooperative community at New Harmony, Indiana.",
+      "credit": "Library of Congress",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:New_harmony_vision.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Thinkers such as Charles Fourier and Robert Owen designed cooperative communities to test new ways of organizing work and everyday life.",
+    "extremism": "unspecified",
+    "methods": [
+      "Model communities",
+      "Cooperation"
+    ],
+    "goals": [
+      "Social ownership",
+      "Economic equality"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "conservatism",
+    "name": "Conservatism",
+    "parent": "politics",
+    "aliases": [
+      "Conservative",
+      "Conservatives"
+    ],
+    "start": 1789,
+    "end": 1815,
+    "period": "c. 1789–1815",
+    "places": [
+      "England",
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Modern conservatism took shape in responses to the French Revolution. Thinkers such as Edmund Burke emphasized inherited institutions and the risks of abrupt political change.",
+    "source": "https://plato.stanford.edu/entries/conservatism/",
+    "image": {
+      "caption": "Edmund Burke, author of Reflections on the Revolution in France.",
+      "credit": "Joshua Reynolds, National Galleries of Scotland",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Conservative thinkers emphasize obligations across generations and ask what might be lost when long-standing institutions change abruptly.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Advocacy"
+    ],
+    "goals": [
+      "Continuity",
+      "Social cohesion"
+    ],
+    "roots": [
+      "Enlightenment",
+      "Romanticism"
+    ]
+  },
+  {
+    "id": "anarchism",
+    "name": "Anarchism",
+    "parent": "politics",
+    "aliases": [
+      "Anarchist",
+      "Anarchists"
+    ],
+    "start": 1793,
+    "end": 1840,
+    "period": "1793–1840 · early modern writers",
+    "places": [
+      "England",
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Anarchists question the legitimacy of imposed political authority and explore voluntary forms of association. William Godwin and Pierre-Joseph Proudhon were early modern writers in this tradition.",
+    "source": "https://plato.stanford.edu/entries/anarchism/",
+    "image": {
+      "caption": "William Godwin, author of An Enquiry Concerning Political Justice.",
+      "credit": "Henry William Pickersgill",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:William_Godwin_by_Henry_William_Pickersgill.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Anarchists question the legitimacy of imposed political authority and explore how people might organize through voluntary association.",
+    "extremism": "unspecified",
+    "methods": [
+      "Direct action",
+      "Voluntary association"
+    ],
+    "goals": [
+      "Self-government",
+      "Individual liberty"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "nationalism",
+    "name": "Nationalism",
+    "parent": "politics",
+    "aliases": [
+      "Nationalist",
+      "Nationalists"
+    ],
+    "start": 1750,
+    "end": 1800,
+    "period": "Late 18th century · modern nationalism",
+    "places": [
+      "France",
+      "Germany"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Nationalist thinkers identify the nation as a political community and often argue for its self-government. Revolutionary France and German-speaking Europe were early centers of modern nationalist thought.",
+    "source": "https://plato.stanford.edu/entries/nationalism/",
+    "image": {
+      "caption": "The storming of the Bastille during the French Revolution, an early setting for modern nationalism.",
+      "credit": "Unidentified painter",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Nationalists see the nation as a political community and often argue that its members should govern themselves.",
+    "extremism": "unspecified",
+    "methods": [
+      "Mass organizing",
+      "Advocacy"
+    ],
+    "goals": [
+      "National self-rule"
+    ],
+    "roots": [
+      "Enlightenment",
+      "Romanticism"
+    ]
+  },
+  {
+    "id": "fascism",
+    "name": "Fascism",
+    "parent": "politics",
+    "aliases": [
+      "Fascist",
+      "Fascists"
+    ],
+    "start": 1914,
+    "end": 1922,
+    "period": "1914–1922",
+    "places": [
+      "Italy"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Fascist movements combined authoritarian rule with extreme nationalism and organized violence. The first organized movement to take power arose in Italy after World War I.",
+    "source": "https://encyclopedia.ushmm.org/content/en/article/fascism-1",
+    "image": {
+      "caption": "Benito Mussolini and other Fascist leaders at a Naples rally shortly before the March on Rome in 1922.",
+      "credit": "Unidentified photographer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Naples_Fascist_rally_on_24_October_1922_(2).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Fascists demand national unity under an authoritarian leader and treat political opposition as a threat to the nation.",
+    "extremism": "endorses",
+    "methods": [
+      "Mass organizing",
+      "Political repression"
+    ],
+    "goals": [
+      "Authoritarian rule",
+      "National supremacy"
+    ],
+    "roots": [
+      "Romanticism"
+    ]
+  },
+  {
+    "id": "italian-fascism",
+    "name": "Italian Fascism",
+    "parent": "fascism",
+    "aliases": [
+      "Mussolinism",
+      "Italian fascist movement"
+    ],
+    "start": 1919,
+    "end": 1919,
+    "period": "1919 · Milan movement",
+    "places": [
+      "Italy"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Benito Mussolini founded the Italian Fascist movement in Milan. It gained power in 1922 and built a dictatorship that suppressed political opposition and pursued colonial expansion.",
+    "source": "https://encyclopedia.ushmm.org/content/en/article/fascism-1",
+    "image": {
+      "caption": "Giacomo Matteotti, an Italian legislator murdered in 1924 after denouncing Fascist electoral violence.",
+      "credit": "Unidentified photographer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Giacomo_Matteotti_2_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Mussolini’s movement built a dictatorship around loyalty to the leader, suppression of independent parties and ambitions for empire.",
+    "extremism": "endorses",
+    "methods": [
+      "Political repression",
+      "Party organizing"
+    ],
+    "goals": [
+      "Authoritarian rule",
+      "Empire"
+    ],
+    "roots": []
+  },
+  {
+    "id": "nazism",
+    "name": "Nazism",
+    "parent": "fascism",
+    "aliases": [
+      "National Socialism",
+      "Nazi ideology",
+      "German National Socialism"
+    ],
+    "start": 1919,
+    "end": 1920,
+    "period": "1919–1920",
+    "places": [
+      "Germany"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Nazism combined dictatorship, racial hierarchy, antisemitism and expansionism. The Nazi regime carried out the Holocaust and persecuted millions of others.",
+    "source": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-party-1",
+    "image": {
+      "caption": "Defendants at the Nuremberg tribunal, where Nazi leaders faced charges after World War II.",
+      "credit": "Raymond D’Addario",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Defendants_in_the_dock_at_nuremberg_trials.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Nazism combined dictatorship, racial hierarchy, antisemitism and territorial expansion. The Nazi regime carried out the Holocaust.",
+    "extremism": "endorses",
+    "methods": [
+      "Political repression",
+      "Party organizing"
+    ],
+    "goals": [
+      "Racial supremacy",
+      "Empire"
+    ],
+    "roots": []
+  },
+  {
+    "id": "neo-nazism",
+    "name": "Neo-Nazism",
+    "parent": "nazism",
+    "aliases": [
+      "Neo Nazi",
+      "Neo Nazis",
+      "Neonazism",
+      "Neo National Socialism"
+    ],
+    "start": 1945,
+    "end": 1950,
+    "period": "1945–1950 · postwar revival",
+    "places": [
+      "Germany"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Neo-Nazi groups revived elements of Nazi ideology after Germany’s defeat in World War II. An early organized example was the Socialist Reich Party, founded in West Germany in 1949.",
+    "source": "https://www.bpb.de/themen/parteien/parteien-in-deutschland/500841/sozialistische-reichspartei/",
+    "image": {
+      "caption": "A neo-Nazi demonstration in Leipzig, Germany.",
+      "credit": "Herder3",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nationale_sozialisten_leipzig_recht_auf_zukunft.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "description": "Neo-Nazi movements seek to revive Nazi beliefs, including antisemitism and racial supremacy.",
+    "extremism": "endorses",
+    "methods": [
+      "Propaganda",
+      "Mass organizing"
+    ],
+    "goals": [
+      "Racial supremacy",
+      "Authoritarian rule"
+    ],
+    "roots": []
+  },
+  {
+    "id": "mutualism",
+    "name": "Mutualism",
+    "parent": "anarchism",
+    "aliases": [
+      "Anarchist mutualism",
+      "Mutualist anarchism"
+    ],
+    "start": 1849,
+    "end": 1849,
+    "period": "1849 · Proudhon’s People’s Bank",
+    "places": [
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Mutualists proposed reciprocal credit and exchange among independent producers. Pierre-Joseph Proudhon’s attempt to establish a people’s bank in Paris put the idea to a practical test.",
+    "source": "https://files.libcom.org/files/Proudhon%20-%20A%20Biography.pdf",
+    "image": {
+      "caption": "Pierre-Joseph Proudhon, the French writer who proposed a system of mutual credit.",
+      "credit": "Gustave Courbet",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pierre_Joseph_Proudhon_1865.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Mutualists envision independent producers exchanging goods and extending credit to one another on reciprocal terms.",
+    "extremism": "unspecified",
+    "methods": [
+      "Cooperation",
+      "Voluntary association"
+    ],
+    "goals": [
+      "Worker autonomy",
+      "Self-government"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "anarchist-communism",
+    "name": "Anarchist communism",
+    "parent": "anarchism",
+    "aliases": [
+      "Anarcho-communism",
+      "Communist anarchism",
+      "Ancom"
+    ],
+    "start": 1876,
+    "end": 1876,
+    "period": "1876 · Italian federation congress",
+    "places": [
+      "Italy"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Anarchist communists favor common ownership and distribution according to need in self-governing communities. The Italian Federation of the International adopted the communist principle at its 1876 congress near Florence.",
+    "source": "https://files.libcom.org/files/cahm-kropotkin_and_the_rise_of_revolutionary_anarchism_1872-1886.pdf",
+    "image": {
+      "caption": "Peter Kropotkin, a theorist of anarchist communism, around 1900.",
+      "credit": "Nadar",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_circa_1900.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Anarchist communists favor common ownership and distribution according to need in self-governing communities.",
+    "extremism": "unspecified",
+    "methods": [
+      "Direct action",
+      "Voluntary association"
+    ],
+    "goals": [
+      "Social ownership",
+      "Self-government"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "anarcho-syndicalism",
+    "name": "Anarcho-syndicalism",
+    "parent": "anarchism",
+    "aliases": [
+      "Anarchist syndicalism",
+      "Anarcho syndicalist"
+    ],
+    "start": 1910,
+    "end": 1910,
+    "period": "1910 · Spanish CNT founded",
+    "places": [
+      "Spain"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Anarcho-syndicalists envision workers’ unions organizing production in a self-governing society. Spain’s CNT, founded in Barcelona in 1910, became one of the movement’s largest organizations.",
+    "source": "https://www.nationalww2museum.org/war/articles/social-revolution-spanish-civil-war",
+    "image": {
+      "caption": "The founding congress of Spain’s anarcho-syndicalist CNT union in 1910.",
+      "credit": "Unidentified photographer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cnt_1910.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Anarcho-syndicalists see workers’ unions as a means to contest employers’ power and eventually organize production themselves.",
+    "extremism": "unspecified",
+    "methods": [
+      "Labor organizing",
+      "Strikes"
+    ],
+    "goals": [
+      "Worker autonomy",
+      "Self-government"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "christian-anarchism",
+    "name": "Christian anarchism",
+    "parent": "anarchism",
+    "aliases": [
+      "Christian anarchist",
+      "Christian anarchists"
+    ],
+    "start": 1893,
+    "end": 1893,
+    "period": "1893 · Tolstoy completes The Kingdom of God Is Within You",
+    "places": [
+      "Russia"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Christian anarchists draw on the teachings of Jesus to question the state’s claim to obedience. Leo Tolstoy developed an influential Russian account grounded in nonviolence.",
+    "source": "https://www.independent.org/pdf/tir/tir_19_03_07_higgs.pdf",
+    "image": {
+      "caption": "Leo Tolstoy at Yasnaya Polyana in 1908.",
+      "credit": "Sergei Prokudin-Gorskii",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Christian anarchists draw on the teachings of Jesus to question the state’s claim to obedience.",
+    "extremism": "renounces",
+    "methods": [
+      "Noncooperation",
+      "Voluntary association"
+    ],
+    "goals": [
+      "Self-government",
+      "Peace"
+    ],
+    "roots": []
+  },
+  {
+    "id": "individualist-anarchism",
+    "name": "Individualist anarchism",
+    "parent": "anarchism",
+    "aliases": [
+      "Anarchist individualism",
+      "Individualist anarchist"
+    ],
+    "start": 1881,
+    "end": 1881,
+    "period": "1881 · first issue of Liberty in Boston",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Individualist anarchists put personal sovereignty and voluntary association at the center of their politics. Benjamin Tucker’s Boston journal Liberty provided a forum for the American tradition.",
+    "source": "https://www.independent.org/pdf/tir/tir_02_3_04_mcelroy.pdf",
+    "image": {
+      "caption": "Benjamin Tucker, editor of the individualist anarchist journal Liberty.",
+      "credit": "Falk studio, New York",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Tucker.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Individualist anarchists place personal sovereignty and voluntary association at the center of political life.",
+    "extremism": "unspecified",
+    "methods": [
+      "Voluntary association",
+      "Advocacy"
+    ],
+    "goals": [
+      "Individual liberty",
+      "Self-government"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "communism",
+    "name": "Communism",
+    "parent": "socialism",
+    "aliases": [
+      "Communist",
+      "Communists"
+    ],
+    "start": 1848,
+    "end": 1848,
+    "period": "1848 · publication of the Communist Manifesto",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Communist traditions envisage a classless society based on common ownership. The date marks the London publication of Marx and Engels’s manifesto for the Communist League, one landmark in a longer history.",
+    "source": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/manifestoofcommu00marx_1/manifestoofcommu00marx_1.pdf",
+    "image": {
+      "caption": "Cover of the first German-language edition of The Communist Manifesto, published in London in 1848.",
+      "credit": "Karl Marx and Friedrich Engels",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Communist-manifesto.png",
+      "licenseUrl": ""
+    },
+    "description": "Communists envision a classless society in which productive resources are held in common.",
+    "extremism": "unspecified",
+    "methods": [
+      "Labor organizing",
+      "Party organizing"
+    ],
+    "goals": [
+      "Classless society",
+      "Social ownership"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "social-democracy",
+    "name": "Social democracy",
+    "parent": "socialism",
+    "aliases": [
+      "Social democrat",
+      "Social democrats"
+    ],
+    "start": 1863,
+    "end": 1869,
+    "period": "1863–1869 · early German workers’ parties",
+    "places": [
+      "Germany"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Social democrats organized workers to win political representation and social reforms through democratic institutions. The dates mark the founding of two early German workers’ parties in Leipzig and Eisenach.",
+    "source": "https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/arbeiterbewegung",
+    "image": {
+      "caption": "August Bebel, an organizer of the German Social Democratic movement.",
+      "credit": "Unidentified photographer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:August_Bebel_c1900.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Social democrats organize through democratic institutions to improve working conditions, expand social protections and give workers a political voice.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Elections",
+      "Labor organizing"
+    ],
+    "goals": [
+      "Social welfare",
+      "Economic equality"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "african-socialism",
+    "name": "African socialism",
+    "parent": "socialism",
+    "aliases": [
+      "African socialist",
+      "African socialisms"
+    ],
+    "start": 1962,
+    "end": 1962,
+    "period": "1962 · Dakar conference on African paths to socialism",
+    "places": [
+      "Senegal"
+    ],
+    "regions": [
+      "West Africa"
+    ],
+    "summary": "During decolonization, African socialists debated how cooperation, public ownership and local communal traditions could shape independent states. Delegates compared several approaches in Dakar in 1962.",
+    "source": "https://www.cambridge.org/core/books/abs/cambridge-history-of-socialism/african-socialism/63DA50AFA765F7152233B08F737CC7FA",
+    "image": {
+      "caption": "Léopold Sédar Senghor, Senegal’s president and a proponent of African socialism, during a 1978 visit to UNESCO.",
+      "credit": "UNESCO / Dominique Roger",
+      "license": "CC BY-SA 3.0 IGO",
+      "source": "https://commons.wikimedia.org/wiki/File:UNESCO_History,_Visite_de_S._Exc._M._L%C3%A9opold_Sedar_Senghor,_Pr%C3%A9sident_de_la_R%C3%A9publique_du_S%C3%A9n%C3%A9gal_-_UNESCO_-_PHOTO0000002688_0001_(cropped).tiff",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en"
+    },
+    "description": "African socialists have debated how public ownership, cooperation and local communal traditions can shape economic life after colonial rule.",
+    "extremism": "unspecified",
+    "methods": [
+      "Cooperation",
+      "Public provision"
+    ],
+    "goals": [
+      "Economic self-reliance",
+      "Social ownership"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "ujamaa",
+    "name": "Ujamaa",
+    "parent": "african-socialism",
+    "aliases": [
+      "Tanzanian socialism",
+      "Ujamaa socialism"
+    ],
+    "start": 1962,
+    "end": 1967,
+    "period": "1962–1967 · Nyerere’s essay to the Arusha Declaration",
+    "places": [
+      "Tanzania"
+    ],
+    "regions": [
+      "East Africa"
+    ],
+    "summary": "Julius Nyerere used the Swahili word for familyhood to describe a socialism based on cooperation and self-reliance. Tanzania later pursued it through nationalization and a controversial program of collective villages.",
+    "source": "https://www.kas.de/en/web/tansania/laenderberichte/detail/-/content/ujamaa-past-and-present",
+    "image": {
+      "caption": "Tanzanian president Julius Nyerere, who set out the principles of ujamaa, in 1975.",
+      "credit": "Rob Mieremet / Anefo",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Nyerere_van_Tanzania,_koppen,_Bestanddeelnr_928-2879_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "description": "Ujamaa takes its name from the idea of familyhood. Julius Nyerere connected it to cooperation, collective villages and economic self-reliance.",
+    "extremism": "unspecified",
+    "methods": [
+      "Collectivization",
+      "Cooperation"
+    ],
+    "goals": [
+      "Economic self-reliance",
+      "Social ownership"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "fourierism",
+    "name": "Fourierism",
+    "parent": "utopian-socialism",
+    "aliases": [
+      "Fourierist socialism",
+      "Fourierist"
+    ],
+    "start": 1808,
+    "end": 1808,
+    "period": "1808 · The Theory of the Four Movements",
+    "places": [
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Charles Fourier proposed cooperative communities called phalanxes in which people could choose work suited to their interests. His first major account appeared in Lyon in 1808.",
+    "source": "https://www.cambridge.org/core/books/abs/fourier-the-theory-of-the-four-movements/introduction/6F070D01FC298ED7DE22F13F1EDACC6F",
+    "image": {
+      "caption": "Charles Fourier in an 1835 portrait by Jean Gigoux.",
+      "credit": "Jean Gigoux, photographed by Françoise Foliot",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_painting_of_Charles_Fourier_by_Jean_Gigoux_%E2%80%94_1835_(3x4_cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "description": "Charles Fourier envisioned communities called phalanxes, where people could choose among different kinds of work according to their interests.",
+    "extremism": "unspecified",
+    "methods": [
+      "Model communities",
+      "Cooperation"
+    ],
+    "goals": [
+      "Worker autonomy",
+      "Social ownership"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "owenism",
+    "name": "Owenism",
+    "parent": "utopian-socialism",
+    "aliases": [
+      "Owenite socialism",
+      "Owenites"
+    ],
+    "start": 1800,
+    "end": 1825,
+    "period": "1800–1825 · New Lanark and New Harmony",
+    "places": [
+      "Scotland",
+      "United States"
+    ],
+    "regions": [
+      "Europe",
+      "North America"
+    ],
+    "summary": "Robert Owen treated education, working conditions and cooperation as tools for reshaping society. His work at New Lanark in Scotland preceded his communal experiment at New Harmony in Indiana.",
+    "source": "https://www.nps.gov/articles/000/secular-utopias-in-america.htm",
+    "image": {
+      "caption": "The mills and workers’ village of New Lanark, where Robert Owen experimented with cooperative reforms.",
+      "credit": "mrpbps",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Lanark_buildings_2009.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "description": "Robert Owen believed that education, working conditions and cooperative ownership could reshape both individuals and society.",
+    "extremism": "unspecified",
+    "methods": [
+      "Model communities",
+      "Education",
+      "Cooperation"
+    ],
+    "goals": [
+      "Social ownership",
+      "Social welfare"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "leninism",
+    "name": "Leninism",
+    "parent": "marxism",
+    "aliases": [
+      "Leninist",
+      "Leninists"
+    ],
+    "start": 1902,
+    "end": 1903,
+    "period": "1902–1903 · Lenin’s party program and the Bolshevik split",
+    "places": [
+      "Russia",
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Lenin argued that a disciplined revolutionary party should lead the working-class movement. His argument developed within Russian social democracy, whose 1903 congress split into Bolshevik and Menshevik factions in London.",
+    "source": "https://assets.cambridge.org/97811071/30326/excerpt/9781107130326_excerpt.pdf",
+    "image": {
+      "caption": "Vladimir Lenin in 1920.",
+      "credit": "Photographer unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Lenin argued that a disciplined revolutionary party should organize and lead the working-class movement.",
+    "extremism": "endorses",
+    "methods": [
+      "Party organizing",
+      "Revolution"
+    ],
+    "goals": [
+      "Workers’ power",
+      "Classless society"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "luxemburgism",
+    "name": "Luxemburgism",
+    "parent": "marxism",
+    "aliases": [
+      "Luxemburgist",
+      "Luxemburgist Marxism"
+    ],
+    "start": 1898,
+    "end": 1899,
+    "period": "1898–1899 · Social Reform or Revolution?",
+    "places": [
+      "Germany"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Rosa Luxemburg defended a revolutionary goal for socialism while supporting workers’ day-to-day struggles for reforms. Her intervention in the German socialist debate supplied an early statement of this position.",
+    "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/socialist-radicalism-rosa-luxemburgs-social-reform-or-revolution",
+    "image": {
+      "caption": "Rosa Luxemburg, whose writings examined the relationship between mass action and political reform.",
+      "credit": "Artist unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Rosa Luxemburg saw workers’ struggles for everyday reforms as part of a broader effort to change who controls the economy.",
+    "extremism": "unspecified",
+    "methods": [
+      "Strikes",
+      "Labor organizing",
+      "Revolution"
+    ],
+    "goals": [
+      "Workers’ power",
+      "Social ownership"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "trotskyism",
+    "name": "Trotskyism",
+    "parent": "leninism",
+    "aliases": [
+      "Trotskyist",
+      "Trotskyite"
+    ],
+    "start": 1923,
+    "end": 1927,
+    "period": "1923–1927 · Soviet Left Opposition",
+    "places": [
+      "Russia"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Trotskyists stress international revolution and criticize the bureaucratic concentration of power in the Soviet state. Leon Trotsky’s conflict with Stalin’s leadership gave these positions an organized following.",
+    "source": "https://www.persee.fr/doc/cmr_0008-0160_1990_num_31_4_2251",
+    "image": {
+      "caption": "Leon Trotsky in 1918.",
+      "credit": "Rijksmuseum",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leon_Trotsky_1918_(3x4_rotated_cropped_b).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "description": "Trotskyists stress international revolution and criticize the concentration of power in a ruling bureaucracy.",
+    "extremism": "endorses",
+    "methods": [
+      "Revolution",
+      "Party organizing"
+    ],
+    "goals": [
+      "Workers’ power",
+      "Classless society"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "marxism-leninism",
+    "name": "Marxism–Leninism",
+    "parent": "leninism",
+    "aliases": [
+      "Marxism Leninism",
+      "Marxist Leninist"
+    ],
+    "start": 1924,
+    "end": 1924,
+    "period": "1924 · Stalin’s Foundations of Leninism lectures",
+    "places": [
+      "Russia"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Soviet leaders developed an official synthesis of Marx’s thought and Lenin’s account of the revolutionary party. Stalin’s 1924 lectures in Moscow mark an early step in its codification.",
+    "source": "https://www.marxists.org/reference/archive/stalin/works/1924/foundations-leninism/introduction.htm",
+    "image": {
+      "caption": "Vladimir Lenin and Joseph Stalin at Gorki in 1922.",
+      "credit": "Maria Ilyinichna Ulyanova",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Stalin_and_lenin_1922.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Marxism–Leninism combines a theory of class struggle with a leading role for a revolutionary party in government.",
+    "extremism": "endorses",
+    "methods": [
+      "Party organizing",
+      "Revolution"
+    ],
+    "goals": [
+      "Social ownership",
+      "Classless society"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "stalinism",
+    "name": "Stalinism",
+    "parent": "marxism-leninism",
+    "aliases": [
+      "Stalinist",
+      "Stalinists"
+    ],
+    "start": 1928,
+    "end": 1928,
+    "period": "1928 · first Soviet five-year plan",
+    "places": [
+      "Russia"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Stalin’s rule combined centralized planning and rapid industrialization with forced collectivization, dictatorship and mass political repression. The first five-year plan marked a decisive economic shift.",
+    "source": "https://www.loc.gov/exhibits/archives/intn.html",
+    "image": {
+      "caption": "Prisoners building the White Sea–Baltic Canal in 1932 under Stalin’s government.",
+      "credit": "Artist unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Canal_Mer_Blanche.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Stalin’s rule combined centralized economic planning and forced collectivization with personal dictatorship and mass repression.",
+    "extremism": "endorses",
+    "methods": [
+      "Central planning",
+      "Collectivization",
+      "Political repression"
+    ],
+    "goals": [
+      "Industrialization",
+      "Centralized power"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "maoism",
+    "name": "Maoism",
+    "parent": "marxism-leninism",
+    "aliases": [
+      "Mao Zedong Thought",
+      "Maoist",
+      "Mao Tse-tung Thought"
+    ],
+    "start": 1945,
+    "end": 1945,
+    "period": "1945 · Yan’an party congress",
+    "places": [
+      "China"
+    ],
+    "regions": [
+      "East Asia"
+    ],
+    "summary": "Mao Zedong adapted Marxism–Leninism to a predominantly rural China, giving peasants a central political role. The Chinese Communist Party formally adopted Mao Zedong Thought as its guide in 1945.",
+    "source": "https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/research/docs/clm54am.pdf",
+    "image": {
+      "caption": "Mao Zedong photographed in Beijing in 1950.",
+      "credit": "Chen Zhengqing",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Maoism gives peasants a central role in revolutionary change and emphasizes organizing in rural communities.",
+    "extremism": "endorses",
+    "methods": [
+      "Revolution",
+      "Rural organizing"
+    ],
+    "goals": [
+      "Workers’ power",
+      "Social ownership"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "neoliberalism",
+    "name": "Neoliberalism",
+    "parent": "liberalism",
+    "aliases": [
+      "Neoliberal",
+      "Neoliberals"
+    ],
+    "start": 1938,
+    "end": 1938,
+    "period": "1938 · Walter Lippmann Colloquium",
+    "places": [
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Participants at a Paris meeting debated how to renew market liberalism amid economic crisis. Neoliberal thinkers have since disagreed about which legal and state institutions best support markets.",
+    "source": "https://assets.press.princeton.edu/chapters/i9827.pdf",
+    "image": {
+      "caption": "Walter Lippmann at his desk in 1936. His work inspired the 1938 Paris colloquium on the future of liberalism.",
+      "credit": "Los Angeles Times",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Walter_Lippmann_at_his_desk,_1936.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "description": "Neoliberal thinkers debate which rules and institutions best support market competition and private enterprise.",
+    "extremism": "unspecified",
+    "methods": [
+      "Policy reform",
+      "Research"
+    ],
+    "goals": [
+      "Free markets",
+      "Competition"
+    ],
+    "roots": []
+  },
+  {
+    "id": "ordoliberalism",
+    "name": "Ordoliberalism",
+    "parent": "liberalism",
+    "aliases": [
+      "Freiburg School",
+      "Ordoliberal"
+    ],
+    "start": 1930,
+    "end": 1939,
+    "period": "1930s · Freiburg School",
+    "places": [
+      "Germany"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Economists and legal scholars at Freiburg argued that competitive markets require a legal order that limits private economic power. Walter Eucken and Franz Böhm helped develop the approach.",
+    "source": "https://www.eucken.de/en/research/history-of-economic-thought/",
+    "image": {
+      "caption": "Walter Eucken, an economist of the Freiburg school.",
+      "credit": "Walter Eucken Institut",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Walter_Eucken2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "description": "Ordoliberals argue that competitive markets need a legal framework strong enough to prevent private firms from concentrating economic power.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Research"
+    ],
+    "goals": [
+      "Competition",
+      "Free markets"
+    ],
+    "roots": []
+  },
+  {
+    "id": "manchester-liberalism",
+    "name": "Manchester liberalism",
+    "parent": "classical-liberalism",
+    "aliases": [
+      "Manchester School",
+      "Manchester liberal"
+    ],
+    "start": 1838,
+    "end": 1839,
+    "period": "1838–1839 · Manchester free-trade campaign",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Manchester liberals made free trade a political cause. The campaign against Britain’s tariffs on imported grain brought Richard Cobden and John Bright to national prominence.",
+    "source": "https://liberalhistory.org.uk/history/anti-corn-law-league/",
+    "image": {
+      "caption": "An Anti-Corn Law League meeting at Exeter Hall in 1846.",
+      "credit": "Artist unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:1846_-_Anti-Corn_Law_League_Meeting.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Manchester liberals campaigned for free trade, arguing that tariffs on imported grain protected landowners at consumers’ expense.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Legislation"
+    ],
+    "goals": [
+      "Free trade",
+      "Free markets"
+    ],
+    "roots": [
+      "Enlightenment",
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "one-nation-conservatism",
+    "name": "One-nation conservatism",
+    "parent": "conservatism",
+    "aliases": [
+      "One Nation Toryism",
+      "One Nation conservative"
+    ],
+    "start": 1845,
+    "end": 1845,
+    "period": "1845 · Disraeli’s novel Sybil",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "One-nation conservatives argue that social obligations bind wealthier and poorer citizens. Later British Conservatives drew on Benjamin Disraeli’s depiction of class division in Sybil to articulate this tradition.",
+    "source": "https://historyofparliament.com/2025/04/19/disraeli-one-nation-conservatism/",
+    "image": {
+      "caption": "Benjamin Disraeli, author of Sybil, photographed in 1878.",
+      "credit": "Cornelius Jabez Hughes",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli,_Earl_of_Beaconsfield_(3x4_cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "One-nation conservatives argue that social obligations bind wealthier and poorer citizens and that extreme class divisions threaten society.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Elections"
+    ],
+    "goals": [
+      "Social cohesion",
+      "Continuity"
+    ],
+    "roots": [
+      "Romanticism",
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "neoconservatism",
+    "name": "Neoconservatism",
+    "parent": "conservatism",
+    "aliases": [
+      "Neoconservative",
+      "Neocon"
+    ],
+    "start": 1960,
+    "end": 1969,
+    "period": "1960s · American intellectual movement",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "American intellectuals who became known as neoconservatives questioned the effects of Great Society programs and opposed the New Left. Their early debates centered on social policy and political culture.",
+    "source": "https://www.cambridge.org/core/journals/modern-american-history/article/making-of-a-neocon/7E20DFC57D4B90283A3FB943750D3211",
+    "image": {
+      "caption": "Irving Kristol, an early American neoconservative writer.",
+      "credit": "Artist unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Kristol,_Irving_undated_Crop_Edit_Alt.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Neoconservatives questioned the effects of expansive social programs and challenged the politics and culture of the New Left.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Research"
+    ],
+    "goals": [
+      "Social order",
+      "National power"
+    ],
+    "roots": []
+  },
+  {
+    "id": "thatcherism",
+    "name": "Thatcherism",
+    "parent": "conservatism",
+    "aliases": [
+      "Thatcherite conservatism",
+      "Thatcherite"
+    ],
+    "start": 1975,
+    "end": 1979,
+    "period": "1975–1979 · party leadership to first Thatcher government",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Margaret Thatcher’s political program combined a strong central government with market liberalization. Her governments privatized state-owned firms and changed the legal position of trade unions.",
+    "source": "https://archives.chu.cam.ac.uk/collections/thatcher-papers/thatcher-biography/",
+    "image": {
+      "caption": "Margaret Thatcher and Ronald Reagan outside the Oval Office in 1987.",
+      "credit": "Reagan White House Photographic Collection",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_and_Prime_Minister_Margaret_Thatcher_on_the_patio_outside_Oval_Office_(Cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Margaret Thatcher’s political program paired centralized government authority with privatization, market competition and restrictions on trade unions.",
+    "extremism": "unspecified",
+    "methods": [
+      "Privatization",
+      "Legislation",
+      "Elections"
+    ],
+    "goals": [
+      "Free markets",
+      "Competition"
+    ],
+    "roots": []
+  },
+  {
+    "id": "pan-africanism",
+    "name": "Pan-Africanism",
+    "parent": "nationalism",
+    "aliases": [
+      "Pan Africanist",
+      "Pan African unity"
+    ],
+    "start": 1900,
+    "end": 1900,
+    "period": "1900 · first Pan-African Conference",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Pan-Africanists have sought solidarity and political cooperation among Africans and people of African descent worldwide. The date and place mark the first Pan-African Conference in London, organized by diaspora activists.",
+    "source": "https://www.cambridge.org/core/journals/african-research-and-documentation/article/new-light-on-the-panafrican-association-part-i/C2FDA6032F1513D09CE2436C3F4C6C80",
+    "image": {
+      "caption": "Henry Sylvester Williams, an organizer of the 1900 Pan-African Conference, photographed in 1905.",
+      "credit": "Ernest Herbert Mills",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:S._Williams_1905.png",
+      "licenseUrl": ""
+    },
+    "description": "Pan-Africanists seek solidarity and political cooperation among Africans and people of African descent worldwide.",
+    "extremism": "unspecified",
+    "methods": [
+      "Coalition building",
+      "Advocacy"
+    ],
+    "goals": [
+      "International solidarity",
+      "National self-rule"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "arab-nationalism",
+    "name": "Arab nationalism",
+    "parent": "nationalism",
+    "aliases": [
+      "Arab nationalist",
+      "Arab nationalists"
+    ],
+    "start": 1870,
+    "end": 1914,
+    "period": "Late Ottoman period · early Arabist circles",
+    "places": [
+      "Lebanon",
+      "Syria"
+    ],
+    "regions": [
+      "West Asia"
+    ],
+    "summary": "Writers and political organizers in Beirut, Damascus and other Ottoman cities debated a shared Arab identity. Their projects ranged from greater local autonomy to political unity across Arabic-speaking territories.",
+    "source": "https://scholar.harvard.edu/files/martinkramer/files/martin_seth_kramer_-_arab_awakening_and_islamic_revival_the_politics_of_ideas_in_the_middle_east_20112008_transaction_publishers.pdf",
+    "image": {
+      "caption": "Butrus al-Bustani, an educator associated with the nineteenth-century Arab cultural revival.",
+      "credit": "Via Prince Cadmus II, Wikimedia Commons",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Butrus_al-Bustani.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Arab nationalists understand Arabic-speaking peoples as a political community. Their projects have ranged from autonomy to political union.",
+    "extremism": "unspecified",
+    "methods": [
+      "Mass organizing",
+      "Advocacy"
+    ],
+    "goals": [
+      "National unity",
+      "National self-rule"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "zionism",
+    "name": "Zionism",
+    "parent": "nationalism",
+    "aliases": [
+      "Zionist",
+      "Zionists"
+    ],
+    "start": 1897,
+    "end": 1897,
+    "period": "1897 · First Zionist Congress in Basel",
+    "places": [
+      "Switzerland"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Zionism developed as a movement for Jewish national self-determination in the historic land of Israel/Palestine. Delegates at the Basel congress adopted a program for a legally recognized Jewish national home in Palestine.",
+    "source": "https://www.gov.il/en/pages/1897-the-first-zionist-congress-takes-place-in-basel",
+    "image": {
+      "caption": "Theodor Herzl at the First Zionist Congress in Basel in 1897.",
+      "credit": "Israel Government Press Office",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:THEODOR_HERZL_AT_THE_FIRST_ZIONIST_CONGRESS_IN_BASEL_ON_25.8.1897._%D7%AA%D7%90%D7%95%D7%93%D7%95%D7%A8_%D7%94%D7%A8%D7%A6%D7%9C_%D7%91%D7%A7%D7%95%D7%A0%D7%92%D7%A8%D7%A1_%D7%94%D7%A6%D7%99%D7%95%D7%A0%D7%99_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F_-_1897.8.25_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Zionism seeks Jewish national self-determination in the historic land of Israel/Palestine.",
+    "extremism": "unspecified",
+    "methods": [
+      "Diplomacy",
+      "Mass organizing"
+    ],
+    "goals": [
+      "National self-rule"
+    ],
+    "roots": []
+  },
+  {
+    "id": "hindutva",
+    "name": "Hindutva",
+    "parent": "nationalism",
+    "aliases": [
+      "Hindutva nationalism",
+      "Hindutva ideology"
+    ],
+    "start": 1923,
+    "end": 1923,
+    "period": "1923 · Essentials of Hindutva",
+    "places": [
+      "India"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "summary": "Vinayak Damodar Savarkar formulated Hindutva as a vision of Hindu national identity grounded in land, descent and culture. His book became a reference point for Hindu nationalist politics.",
+    "source": "https://egyankosh.ac.in/bitstream/123456789/89398/1/Block-5.pdf",
+    "image": {
+      "caption": "Vinayak Damodar Savarkar, author of Essentials of Hindutva.",
+      "credit": "Artist unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Swatyantra_Vir_Savarkar.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Hindutva defines national belonging through a conception of Hindu identity grounded in land, descent and culture.",
+    "extremism": "unspecified",
+    "methods": [
+      "Mass organizing",
+      "Education"
+    ],
+    "goals": [
+      "National unity",
+      "Hindu nationhood"
+    ],
+    "roots": []
+  },
+  {
+    "id": "three-principles",
+    "name": "Three Principles of the People",
+    "parent": "nationalism",
+    "aliases": [
+      "Sanmin zhuyi",
+      "San Min Chu I",
+      "Sun Yat-senism"
+    ],
+    "start": 1905,
+    "end": 1905,
+    "period": "1905 · United League journal in Tokyo",
+    "places": [
+      "Japan"
+    ],
+    "regions": [
+      "East Asia"
+    ],
+    "summary": "Sun Yat-sen set out a program of nationalism, popular government and people’s livelihood for China. He first presented the three principles together in the journal of the Chinese revolutionary alliance based in Tokyo.",
+    "source": "https://chiculture.org.hk/en/photo-story/1818",
+    "image": {
+      "caption": "Sun Yat-sen in 1922.",
+      "credit": "上海波尔照相馆",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Sun Yat-sen linked three political goals in one program: nationalism, popular government and people’s livelihood.",
+    "extremism": "unspecified",
+    "methods": [
+      "Revolution",
+      "Party organizing"
+    ],
+    "goals": [
+      "National self-rule",
+      "Democracy",
+      "Social welfare"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "garveyism",
+    "name": "Garveyism",
+    "parent": "pan-africanism",
+    "aliases": [
+      "Garveyite nationalism",
+      "Garveyite"
+    ],
+    "start": 1914,
+    "end": 1914,
+    "period": "1914 · UNIA established in Jamaica",
+    "places": [
+      "Jamaica"
+    ],
+    "regions": [
+      "Caribbean"
+    ],
+    "summary": "Marcus Garvey’s movement linked Black nationalism with worldwide organization, economic self-reliance and an independent Africa. He founded the Universal Negro Improvement Association in Jamaica in 1914.",
+    "source": "https://www.archives.gov/research/african-americans/individuals/marcus-garvey",
+    "image": {
+      "caption": "Marcus Garvey, founder of the Universal Negro Improvement Association.",
+      "credit": "Keystone View Company, restored by Adam Cuerden",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Garvey,_%22Provisional_President_of_Africa%22,_by_the_Keystone_View_Company.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Marcus Garvey’s movement linked Black nationalism with worldwide organization, economic self-reliance and an independent Africa.",
+    "extremism": "unspecified",
+    "methods": [
+      "Mass organizing",
+      "Cooperation"
+    ],
+    "goals": [
+      "Economic self-reliance",
+      "National self-rule"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "baathism",
+    "name": "Baʿathism",
+    "parent": "arab-nationalism",
+    "aliases": [
+      "Baathism",
+      "Ba'athism",
+      "Baathist socialism"
+    ],
+    "start": 1947,
+    "end": 1947,
+    "period": "1947 · founding congress in Damascus",
+    "places": [
+      "Syria"
+    ],
+    "regions": [
+      "West Asia"
+    ],
+    "summary": "Baʿathism joined Arab nationalism with a socialist economic program. The party’s founding congress adopted a constitution that treated Arab unity as a central political goal.",
+    "source": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/sy/syriacountrystud00coll_0/syriacountrystud00coll_0.pdf",
+    "tags": [
+      "socialism"
+    ],
+    "image": {
+      "caption": "Michel Aflaq, a founder of the Baʿath Party, in 1963.",
+      "credit": "Fritz Basch / Anefo",
+      "license": "CC BY-SA 3.0 nl",
+      "source": "https://commons.wikimedia.org/wiki/File:Michel_Aflaq_1963.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"
+    },
+    "description": "Baʿathists combine a program of Arab political unity with a commitment to socialism.",
+    "extremism": "unspecified",
+    "methods": [
+      "Party organizing",
+      "Revolution"
+    ],
+    "goals": [
+      "National unity",
+      "Social ownership"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "falangism",
+    "name": "Falangism",
+    "parent": "fascism",
+    "aliases": [
+      "Spanish Falangism",
+      "Falangist"
+    ],
+    "start": 1933,
+    "end": 1933,
+    "period": "1933 · founding of Falange Española",
+    "places": [
+      "Spain"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "The Spanish Falange advocated an authoritarian nationalist state and rejected parliamentary democracy. José Antonio Primo de Rivera publicly launched the movement in Madrid in 1933.",
+    "source": "https://archivo.historico.uma.es/historico/index.php/5axhp",
+    "image": {
+      "caption": "José Antonio Primo de Rivera, founder of the Spanish Falange.",
+      "credit": "Artist unknown",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:FOTOGRAFIA_DE_JOSE_ANTONIO_PRIMO_DE_RIVERA_2.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "description": "Falangists rejected parliamentary democracy and advocated an authoritarian nationalist state organized around occupational syndicates.",
+    "extremism": "endorses",
+    "methods": [
+      "Party organizing",
+      "Political repression"
+    ],
+    "goals": [
+      "Authoritarian rule",
+      "National unity"
+    ],
+    "roots": []
+  },
+  {
+    "id": "british-fascism",
+    "name": "British fascism",
+    "parent": "fascism",
+    "aliases": [
+      "British fascist movement",
+      "Mosleyism"
+    ],
+    "start": 1932,
+    "end": 1932,
+    "period": "1932 · British Union of Fascists formed",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Oswald Mosley’s British Union of Fascists drew inspiration from Mussolini’s dictatorship. It became the most prominent organization in a wider British fascist movement and promoted antisemitism.",
+    "source": "https://phm.org.uk/collection/labour-history-archive-study-centre/union-of-fascists/",
+    "image": {
+      "caption": "A plaque in East London commemorates resistance to the British Union of Fascists’ planned march in 1936.",
+      "credit": "Richard Allen",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Battle-of-Cable-Street-red-plaque.png",
+      "licenseUrl": ""
+    },
+    "description": "Oswald Mosley’s movement promoted authoritarian rule, antisemitism and a state that would organize economic life through occupational groups.",
+    "extremism": "endorses",
+    "methods": [
+      "Mass organizing",
+      "Party organizing"
+    ],
+    "goals": [
+      "Authoritarian rule",
+      "National unity"
+    ],
+    "roots": []
+  },
+  {
+    "id": "feminism",
+    "name": "Feminism",
+    "parent": "politics",
+    "aliases": [
+      "Feminist movement",
+      "Feminist"
+    ],
+    "start": 1791,
+    "end": 1792,
+    "period": "1791–1792 · early rights declarations",
+    "places": [
+      "France",
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Feminist movements seek to end gender-based subordination. Olympe de Gouges challenged the exclusion of women from revolutionary French citizenship, and Mary Wollstonecraft argued for women’s education and equality in England. These texts mark one early strand of a much wider history.",
+    "source": "https://plato.stanford.edu/entries/histfem-condorcet/index.html",
+    "image": {
+      "caption": "Mary Wollstonecraft, author of A Vindication of the Rights of Woman, painted by John Opie.",
+      "credit": "John Opie",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Portrait.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Feminists challenge gender-based subordination in public and private life, including unequal access to education, work and political power.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Mass organizing"
+    ],
+    "goals": [
+      "Gender equality",
+      "Equal rights"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "liberal-feminism",
+    "name": "Liberal feminism",
+    "parent": "feminism",
+    "aliases": [
+      "Liberal feminist"
+    ],
+    "start": 1869,
+    "end": 1869,
+    "period": "1869 · The Subjection of Women",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Liberal feminists seek individual freedom and equal rights across political and private life. John Stuart Mill’s book challenged English law that gave husbands power over their wives.",
+    "source": "https://plato.stanford.edu/entries/mill-moral-political/index.html",
+    "tags": [
+      "liberalism"
+    ],
+    "image": {
+      "caption": "John Stuart Mill, author of The Subjection of Women, photographed around 1870.",
+      "credit": "London Stereoscopic Company",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Liberal feminists seek individual freedom and equal rights across political and private life, including within marriage.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Advocacy"
+    ],
+    "goals": [
+      "Equal rights",
+      "Gender equality"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "black-feminism",
+    "name": "Black feminism",
+    "parent": "feminism",
+    "aliases": [
+      "Black feminist thought",
+      "Black feminist"
+    ],
+    "start": 1832,
+    "end": 1832,
+    "period": "1832 · Maria Stewart’s Boston address",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Black feminists examine how racism and sexism together shape Black women’s lives. In an early public address, abolitionist Maria Stewart described the obstacles to education and work faced by free Black women in Boston.",
+    "source": "https://www.nps.gov/articles/000/a-great-inheritance-prejudice-racism-and-black-women-in-anti-slavery-societies.htm",
+    "image": {
+      "caption": "Sojourner Truth, abolitionist and women’s rights advocate, in 1870.",
+      "credit": "Randall Studio",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Sojourner_Truth,_1870_(cropped,_restored).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Black feminists examine how racism and sexism together shape Black women’s political, economic and personal lives.",
+    "extremism": "unspecified",
+    "methods": [
+      "Coalition building",
+      "Advocacy"
+    ],
+    "goals": [
+      "Racial equality",
+      "Gender equality"
+    ],
+    "roots": []
+  },
+  {
+    "id": "intersectional-feminism",
+    "name": "Intersectional feminism",
+    "parent": "black-feminism",
+    "aliases": [
+      "Intersectional feminist",
+      "Intersectionality"
+    ],
+    "start": 1989,
+    "end": 1989,
+    "period": "1989 · Crenshaw’s legal essay",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Kimberlé Crenshaw drew on Black feminist thought to show how discrimination law could overlook Black women when it examined race and sex in isolation. Intersectional feminists study how multiple forms of disadvantage interact.",
+    "source": "https://www.bristol.ac.uk/media-library/sites/law/documents/Demarginalizing%20the%20Intersection%20of%20Race%20and%20Sex%20-%20A%20Black%20Feminist%20Critique.pdf",
+    "image": {
+      "caption": "Legal scholar Kimberlé Crenshaw at the Essence Festival in New Orleans.",
+      "credit": "Runawaymo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr._Kimberl%C3%A9_Crenshaw_at_2026_Essence_Festival_of_Culture_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "description": "Intersectional feminists examine how different forms of disadvantage interact and how institutions can miss discrimination when they treat each form in isolation.",
+    "extremism": "unspecified",
+    "methods": [
+      "Research",
+      "Coalition building"
+    ],
+    "goals": [
+      "Equal rights",
+      "Gender equality",
+      "Racial equality"
+    ],
+    "roots": []
+  },
+  {
+    "id": "radical-feminism",
+    "name": "Radical feminism",
+    "parent": "feminism",
+    "aliases": [
+      "Radical feminist"
+    ],
+    "start": 1969,
+    "end": 1969,
+    "period": "1969 · Redstockings Manifesto",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Radical feminists identify male domination as a political structure extending into everyday life. The Redstockings manifesto, published in New York, voiced an early American version of this argument.",
+    "source": "https://www.redstockings.org/a-collective-radical-feminist-declaration",
+    "image": {
+      "caption": "Redstockings co-founder Ellen Willis in the Village Voice offices in the late 1970s.",
+      "credit": "NonaWA",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ellen_willis.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "description": "Radical feminists identify male domination as a political structure that extends into relationships and everyday life.",
+    "extremism": "unspecified",
+    "methods": [
+      "Direct action",
+      "Education"
+    ],
+    "goals": [
+      "Gender equality",
+      "End patriarchy"
+    ],
+    "roots": []
+  },
+  {
+    "id": "ecofeminism",
+    "name": "Ecofeminism",
+    "parent": "feminism",
+    "aliases": [
+      "Ecological feminism",
+      "Ecofeminist"
+    ],
+    "start": 1974,
+    "end": 1974,
+    "period": "1974 · d’Eaubonne names the tradition",
+    "places": [
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Ecofeminists study connections between the domination of women and the exploitation of nature. Françoise d’Eaubonne introduced the term in her book Le féminisme ou la mort.",
+    "source": "https://bibliographies.uqam.ca/bibliofem/bibliographie/WRDH3T2T",
+    "tags": [
+      "green-politics"
+    ],
+    "image": {
+      "caption": "Wangari Maathai, founder of Kenya’s Green Belt Movement, in Washington, D.C.",
+      "credit": "Kingkongphoto & www.celebrity-photos.com",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "description": "Ecofeminists study connections between the domination of women and the exploitation of nature.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Direct action"
+    ],
+    "goals": [
+      "Ecological protection",
+      "Gender equality"
+    ],
+    "roots": []
+  },
+  {
+    "id": "green-politics",
+    "name": "Green politics",
+    "parent": "politics",
+    "aliases": [
+      "Political ecologism",
+      "Green political movement",
+      "Ecologism"
+    ],
+    "start": 1972,
+    "end": 1972,
+    "period": "1972 · United Tasmania Group founded",
+    "places": [
+      "Australia"
+    ],
+    "regions": [
+      "Oceania"
+    ],
+    "summary": "Green political movements put ecological limits at the center of public decisions. In Hobart, a campaign to save Lake Pedder helped give rise to the United Tasmania Group, an early electoral expression of green politics.",
+    "source": "https://www.utas.edu.au/tasmanian-companion/biogs/E000437b.htm",
+    "image": {
+      "caption": "Lake Pedder in Tasmania in 1954, before the dam project that drew green campaigners.",
+      "credit": "Bill Tomsett, courtesy of Janette Asche",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Pedder_in_1954_refelecting_the_Frankland_Range._Picture_COURTESY_OF_JANETTE_ASCHE.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Green political movements put ecological limits and the long-term effects of public decisions at the center of politics.",
+    "extremism": "unspecified",
+    "methods": [
+      "Elections",
+      "Advocacy"
+    ],
+    "goals": [
+      "Ecological protection"
+    ],
+    "roots": []
+  },
+  {
+    "id": "deep-ecology",
+    "name": "Deep ecology",
+    "parent": "green-politics",
+    "aliases": [
+      "Deep ecology movement",
+      "Deep ecologist"
+    ],
+    "start": 1973,
+    "end": 1973,
+    "period": "1973 · Næss’s deep ecology essay",
+    "places": [
+      "Norway"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Arne Næss and fellow Norwegian thinkers developed an ecological philosophy in which living things have value in their own right. Næss’s 1973 essay introduced the distinction between shallow and deep ecological movements.",
+    "source": "https://plato.stanford.edu/entries/ethics-environmental/",
+    "image": {
+      "caption": "Arne Næss, the philosopher who introduced the term deep ecology, in 2003.",
+      "credit": "Vindheim",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arne_N%C3%A6ss,_2003_(cropped)_(cropped).jpg",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "description": "Deep ecologists argue that living things have value in their own right, independently of their usefulness to humans.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Direct action"
+    ],
+    "goals": [
+      "Ecological protection"
+    ],
+    "roots": []
+  },
+  {
+    "id": "social-ecology",
+    "name": "Social ecology",
+    "parent": "green-politics",
+    "aliases": [
+      "Bookchinite social ecology",
+      "Social ecologist"
+    ],
+    "start": 1974,
+    "end": 1974,
+    "period": "1974 · Institute for Social Ecology founded",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Murray Bookchin argued that ecological destruction grows out of social hierarchy and domination. He and Dan Chodorkoff founded the Institute for Social Ecology to develop and teach this approach.",
+    "source": "https://social-ecology.org/wp/about/mission/",
+    "image": {
+      "caption": "Social ecology theorist Murray Bookchin at home in Burlington, Vermont, in 1990.",
+      "credit": "Debbie Bookchin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Murray_Bookchin,_Burlington_Vermont,_1990.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "description": "Social ecologists examine how social hierarchy and domination contribute to ecological destruction.",
+    "extremism": "unspecified",
+    "methods": [
+      "Education",
+      "Local assemblies"
+    ],
+    "goals": [
+      "Ecological protection",
+      "Self-government"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "environmental-justice",
+    "name": "Environmental justice",
+    "parent": "green-politics",
+    "aliases": [
+      "Environmental justice movement",
+      "EJ movement"
+    ],
+    "start": 1982,
+    "end": 1982,
+    "period": "1982 · Warren County protests",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Environmental justice organizers challenge the unequal distribution of pollution and the exclusion of affected residents from decisions. Black residents of Warren County, North Carolina, protested a toxic-waste landfill in an early landmark of the US movement.",
+    "source": "https://www.si.edu/sites/default/files/sidedoor/building_a_movement_-_sidedoor_s9_ep9.pdf",
+    "image": {
+      "caption": "A historical marker in Afton, North Carolina, commemorates the protests against a PCB landfill.",
+      "credit": "Indy beetle",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Afton,_North_Carolina_01.jpg",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "description": "Environmental justice organizers challenge the unequal distribution of pollution and seek a voice for affected communities in public decisions.",
+    "extremism": "unspecified",
+    "methods": [
+      "Community organizing",
+      "Direct action"
+    ],
+    "goals": [
+      "Environmental equity",
+      "Equal rights"
+    ],
+    "roots": []
+  },
+  {
+    "id": "degrowth",
+    "name": "Degrowth",
+    "parent": "green-politics",
+    "aliases": [
+      "Décroissance",
+      "Degrowth movement"
+    ],
+    "start": 2002,
+    "end": 2008,
+    "period": "2002–2008 · French movement and Paris conference",
+    "places": [
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Degrowth advocates seek to reduce material and energy use in wealthy economies while improving social well-being. Organizers in France revived the term décroissance, and Paris hosted the first international degrowth conference in 2008.",
+    "source": "https://degrowth.info/about/history-of-degrowth",
+    "image": {
+      "caption": "Degrowth thinker Serge Latouche at an economics festival in Trento, Italy, in 2012.",
+      "credit": "Niccolò Caranti",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Serge_Latouche_-_Festival_Economia_2012_(3x4_cropped).JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "description": "Degrowth advocates seek to reduce material and energy use in wealthy economies while improving social well-being.",
+    "extremism": "unspecified",
+    "methods": [
+      "Research",
+      "Advocacy"
+    ],
+    "goals": [
+      "Lower consumption",
+      "Ecological protection"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "republicanism",
+    "name": "Republicanism",
+    "parent": "politics",
+    "aliases": [
+      "Republican political thought",
+      "Republican tradition"
+    ],
+    "start": -54,
+    "end": -51,
+    "period": "54–51 BCE · Cicero’s De re publica",
+    "places": [
+      "Italy"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Republican thinkers ask how citizens can govern a commonwealth and prevent abuses of public power. An influential early account comes from Cicero’s dialogue on the Roman republic, written in the first century BCE.",
+    "source": "https://plato.stanford.edu/entries/ancient-political/",
+    "image": {
+      "caption": "Bust of the Roman republican thinker Cicero at the Capitoline Museums in Rome.",
+      "credit": "José Luiz Bernardes Ribeiro",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "description": "Republican thinkers ask how citizens can govern a commonwealth and protect themselves against arbitrary power.",
+    "extremism": "unspecified",
+    "methods": [
+      "Institutional reform",
+      "Civic participation"
+    ],
+    "goals": [
+      "Self-government",
+      "Civil liberties"
+    ],
+    "roots": [
+      "Classical antiquity"
+    ]
+  },
+  {
+    "id": "florentine-republicanism",
+    "name": "Florentine republicanism",
+    "parent": "republicanism",
+    "aliases": [
+      "Florentine civic humanism",
+      "Florentine republican thought"
+    ],
+    "start": 1403,
+    "end": 1404,
+    "period": "1403–1404 · Bruni’s praise of Florence",
+    "places": [
+      "Italy"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Florentine writers defended their city’s republican institutions through the language of civic virtue and participation. Leonardo Bruni’s praise of Florence is an early example of this argument.",
+    "source": "https://plato.stanford.edu/entries/humanism-civic/",
+    "image": {
+      "caption": "A portrait of Florentine chancellor and historian Leonardo Bruni.",
+      "credit": "Unknown artist, Walker Art Gallery",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Walker_Art_Gallery,_Leonard_Bruni.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Writers in this tradition defended civic participation and argued that the survival of a republic depends on the conduct of its citizens.",
+    "extremism": "unspecified",
+    "methods": [
+      "Civic participation",
+      "Advocacy"
+    ],
+    "goals": [
+      "Self-government",
+      "Civic virtue"
+    ],
+    "roots": [
+      "Classical antiquity",
+      "Renaissance"
+    ]
+  },
+  {
+    "id": "english-republicanism",
+    "name": "English republicanism",
+    "parent": "republicanism",
+    "aliases": [
+      "English republican thought",
+      "English commonwealth tradition"
+    ],
+    "start": 1656,
+    "end": 1656,
+    "period": "1656 · Harrington’s Oceana",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "During the English Commonwealth, republican writers debated how a free state should govern itself. James Harrington’s imagined commonwealth linked the distribution of land to political power and proposed voting and rotation in office.",
+    "source": "https://www.marxists.org/reference/archive/harrington-james/1656/oceana/ch04.htm",
+    "image": {
+      "caption": "Portrait of James Harrington, author of The Commonwealth of Oceana.",
+      "credit": "After Peter Lely",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Harrington_by_Sir_Peter_Lely.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Writers in this tradition explored how a commonwealth could limit the concentration of power through voting, land ownership and rotation in office.",
+    "extremism": "unspecified",
+    "methods": [
+      "Institutional reform",
+      "Advocacy"
+    ],
+    "goals": [
+      "Self-government",
+      "Limited government"
+    ],
+    "roots": [
+      "Classical antiquity",
+      "Renaissance",
+      "Reformation"
+    ]
+  },
+  {
+    "id": "brazilian-republicanism",
+    "name": "Brazilian republicanism",
+    "parent": "republicanism",
+    "aliases": [
+      "Brazilian republican movement",
+      "Republicanismo brasileiro"
+    ],
+    "start": 1870,
+    "end": 1870,
+    "period": "1870 · Brazilian Republican Manifesto",
+    "places": [
+      "Brazil"
+    ],
+    "regions": [
+      "South America"
+    ],
+    "summary": "Nineteenth-century Brazilian republicans sought to replace the empire with a republic. A manifesto published in Rio de Janeiro made the case for a federal system and a greater role for the provinces.",
+    "source": "https://bmol.lencoispaulista.sp.gov.br/xmlui/bitstream/handle/1/406/Os%20programas%20dos%20partidos%20%5B1878%5D.pdf?isAllowed=y&sequence=1",
+    "image": {
+      "caption": "Benedito Calixto’s 1893 painting of the proclamation of Brazil’s republic.",
+      "credit": "Benedito Calixto",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_by_Benedito_Calixto_1893.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Republican campaigners sought to replace the empire with a federal republic and give the provinces a stronger political role.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Party organizing"
+    ],
+    "goals": [
+      "Self-government",
+      "Federalism"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "political-nonviolence",
+    "name": "Political nonviolence",
+    "parent": "politics",
+    "aliases": [
+      "Nonviolence",
+      "Principled nonviolence",
+      "Political non-violence"
+    ],
+    "start": 1838,
+    "end": 1838,
+    "period": "1838 · Boston peace convention",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Political nonviolence treats the refusal to inflict violence as a principle for collective action. In an early organized American example, reformers at a Boston peace convention issued a declaration rejecting the use of physical force against governments.",
+    "source": "https://nonresistance.org/docs_htm/Declaration_of_Sentiments.html",
+    "image": {
+      "caption": "William Lloyd Garrison, abolitionist and organizer of the New England Non-Resistance Society.",
+      "credit": "Liljenquist Family Collection, Library of Congress",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:William_Lloyd_Garrison,_abolitionist,_journalist,_and_editor_of_The_Liberator_LCCN2017660623_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Political nonviolence treats the means people use in a struggle as part of the political change they seek.",
+    "extremism": "renounces",
+    "methods": [
+      "Noncooperation",
+      "Civil resistance"
+    ],
+    "goals": [
+      "Peace"
+    ],
+    "roots": []
+  },
+  {
+    "id": "gandhism",
+    "name": "Gandhism",
+    "parent": "political-nonviolence",
+    "aliases": [
+      "Gandhian philosophy",
+      "Gandhian thought",
+      "Gandhian nonviolence"
+    ],
+    "start": 1906,
+    "end": 1909,
+    "period": "1906–1909 · South African campaigns and Hind Swaraj",
+    "places": [
+      "South Africa"
+    ],
+    "regions": [
+      "Southern Africa"
+    ],
+    "summary": "Mohandas Gandhi developed his political philosophy through the struggles of Indians in South Africa. He connected nonviolence to self-rule and set out his critique of modern civilization in Hind Swaraj in 1909.",
+    "source": "https://www.mkgandhi.org/social_reform/intro.php",
+    "image": {
+      "caption": "Mohandas Gandhi in London in 1931.",
+      "credit": "Elliott & Fry",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Gandhi connected personal conduct, collective action and self-rule. He asked how people could withdraw cooperation from institutions they considered unjust.",
+    "extremism": "renounces",
+    "methods": [
+      "Noncooperation",
+      "Civil resistance"
+    ],
+    "goals": [
+      "Self-government",
+      "Peace"
+    ],
+    "roots": [
+      "Romanticism",
+      "Industrial Revolution",
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "satyagraha",
+    "name": "Satyagraha",
+    "parent": "gandhism",
+    "aliases": [
+      "Satyāgraha",
+      "Truth force"
+    ],
+    "start": 1906,
+    "end": 1908,
+    "period": "1906–1908 · Johannesburg pledge and naming",
+    "places": [
+      "South Africa"
+    ],
+    "regions": [
+      "Southern Africa"
+    ],
+    "summary": "Gandhi used satyagraha for a principle of resistance grounded in truth and nonviolence. A pledge against compulsory registration in Johannesburg began the campaign in 1906. The name followed in 1908.",
+    "source": "https://www.gandhiheritageportal.org/eventcontentdetail/OA%3D%3D/NzQxOQ%3D%3D",
+    "image": {
+      "caption": "Gandhi and fellow marchers during the Salt March in India in 1930.",
+      "credit": "Photographer unknown, scan by Yann",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Satyagraha ties resistance to a commitment to truth and a willingness to accept personal costs for one’s convictions.",
+    "extremism": "renounces",
+    "methods": [
+      "Civil resistance",
+      "Noncooperation"
+    ],
+    "goals": [
+      "Justice",
+      "Peace"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "sarvodaya",
+    "name": "Sarvodaya",
+    "parent": "gandhism",
+    "aliases": [
+      "Sarvodaya philosophy",
+      "Sarvodaya movement"
+    ],
+    "start": 1908,
+    "end": 1908,
+    "period": "1908 · Gandhi’s Sarvodaya essays",
+    "places": [
+      "South Africa"
+    ],
+    "regions": [
+      "Southern Africa"
+    ],
+    "summary": "Sarvodaya expresses Gandhi’s ideal of the welfare of all. His Gujarati adaptation of John Ruskin’s writing on the dignity of labor appeared in installments in the South African newspaper Indian Opinion.",
+    "source": "https://confluence.bucknell.edu/node/3411/about",
+    "image": {
+      "caption": "A souvenir edition of Indian Opinion, the newspaper that serialized Gandhi’s Sarvodaya.",
+      "credit": "Indian Opinion, via Mani Bhavan Gandhi Sangrahalaya",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Opinion.png",
+      "licenseUrl": ""
+    },
+    "description": "Sarvodaya expresses the ideal of the welfare of all and places particular value on the dignity of labor.",
+    "extremism": "renounces",
+    "methods": [
+      "Community organizing",
+      "Cooperation"
+    ],
+    "goals": [
+      "Social welfare",
+      "Economic equality"
+    ],
+    "roots": [
+      "Romanticism",
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "bhoodan",
+    "name": "Bhoodan",
+    "parent": "sarvodaya",
+    "aliases": [
+      "Bhoodan movement",
+      "Bhudan",
+      "Land Gift Movement"
+    ],
+    "start": 1951,
+    "end": 1951,
+    "period": "1951 · first Pochampally land gift",
+    "places": [
+      "India"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "summary": "Vinoba Bhave sought voluntary gifts of farmland for landless families. A donation at Pochampally began a wider Gandhian campaign for land redistribution.",
+    "source": "https://www.mkgandhi.org/vinoba/pranav_bk/letter18.php",
+    "image": {
+      "caption": "Vinoba Bhave and Jawaharlal Nehru visiting the Kurukshetra refugee camp in 1948.",
+      "credit": "Photo Division, Government of India",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Jawaharlal_Nehru,_Acharya_Vinoba_Bhave_and_others_at_the_Kurukshetra_Refugees_Camp_in_1948.jpg",
+      "licenseUrl": ""
+    },
+    "description": "Bhoodan organizers asked landowners to donate farmland voluntarily so that families without land could cultivate it.",
+    "extremism": "renounces",
+    "methods": [
+      "Rural organizing",
+      "Voluntary giving"
+    ],
+    "goals": [
+      "Land redistribution",
+      "Economic equality"
+    ],
+    "roots": []
+  },
+  {
+    "id": "sarvodaya-shramadana",
+    "name": "Sarvodaya Shramadana",
+    "parent": "sarvodaya",
+    "aliases": [
+      "Sarvodaya Shramadana movement",
+      "Sri Lankan Sarvodaya"
+    ],
+    "start": 1958,
+    "end": 1958,
+    "period": "1958 · first Sri Lankan work camp",
+    "places": [
+      "Sri Lanka"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "summary": "A. T. Ariyaratne organized volunteers to build a village road. This work camp launched a Sri Lankan movement for village development through shared labor.",
+    "source": "https://www.sarvodaya.org/about-us/",
+    "image": {
+      "caption": "A. T. Ariyaratne, founder of Sri Lanka’s Sarvodaya Shramadana movement.",
+      "credit": "Sarvodaya Shramadana",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr_Ariyaratne_meeting_with_leaders_in_the_North_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "description": "Participants pool their labor to meet village needs, linking community development to an ideal of shared well-being.",
+    "extremism": "renounces",
+    "methods": [
+      "Cooperation",
+      "Rural organizing"
+    ],
+    "goals": [
+      "Community development",
+      "Social welfare"
+    ],
+    "roots": [
+      "Decolonization"
+    ]
+  },
+  {
+    "id": "kingian-nonviolence",
+    "name": "Kingian nonviolence",
+    "parent": "political-nonviolence",
+    "aliases": [
+      "Kingian philosophy",
+      "Kingian non-violence"
+    ],
+    "start": 1955,
+    "end": 1956,
+    "period": "1955–1956 · Montgomery bus boycott",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Martin Luther King Jr. drew on Christian love and Gandhian political thought. During the Montgomery bus boycott he practiced and publicly articulated nonviolence as a way to overcome segregation.",
+    "source": "https://kinginstitute.stanford.edu/nonviolence",
+    "tags": [
+      "gandhism"
+    ],
+    "image": {
+      "caption": "Crowds at the 1963 March on Washington, where Martin Luther King Jr. spoke.",
+      "credit": "Rowland Scherman / US National Archives",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Martin Luther King Jr. connected Christian love with collective action against segregation and sought reconciliation alongside political change.",
+    "extremism": "renounces",
+    "methods": [
+      "Civil resistance",
+      "Community organizing"
+    ],
+    "goals": [
+      "Racial equality",
+      "Equal rights"
+    ],
+    "roots": []
+  },
+  {
+    "id": "libertarianism",
+    "name": "Libertarianism",
+    "parent": "politics",
+    "aliases": [
+      "Libertarian thought",
+      "Libertarian"
+    ],
+    "start": 1858,
+    "end": 1858,
+    "period": "1858 · Déjacque publishes Le Libertaire",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Libertarian traditions emphasize individual liberty and disagree over property, markets and the state. The clue follows an early use of the political label by the French anarchist Joseph Déjacque in his New York newspaper.",
+    "source": "https://files.libcom.org/files/Le%20Humanisphere.pdf",
+    "image": {
+      "caption": "Le Libertaire, the French-language newspaper Joseph Déjacque published in New York.",
+      "credit": "Le Libertaire, scan by Anthena",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Libertaire_(1858-1861).png",
+      "licenseUrl": ""
+    },
+    "description": "Libertarian traditions give individual liberty a central place and disagree about property, markets and the legitimate powers of government.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Voluntary association"
+    ],
+    "goals": [
+      "Individual liberty"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "minarchism",
+    "name": "Minarchism",
+    "parent": "libertarianism",
+    "aliases": [
+      "Minimal-state libertarianism",
+      "Night-watchman state",
+      "Minarchist"
+    ],
+    "start": 1974,
+    "end": 1974,
+    "period": "1974 · Anarchy, State, and Utopia",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Minarchists limit the legitimate functions of government to protecting individual rights. Robert Nozick defended a minimal state in his 1974 book.",
+    "source": "https://plato.stanford.edu/entries/nozick-political/",
+    "image": {
+      "caption": "Robert Nozick on the December 1977 cover of Libertarian Review.",
+      "credit": "Libertarian Review",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Nozick_1977_Libertarian_Review_cover_(4x5_cropped).jpg",
+      "licenseUrl": ""
+    },
+    "description": "Minarchists argue that government should have only the powers necessary to protect individual rights.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy",
+      "Institutional reform"
+    ],
+    "goals": [
+      "Limited government",
+      "Individual liberty"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "anarcho-capitalism",
+    "name": "Anarcho-capitalism",
+    "parent": "libertarianism",
+    "aliases": [
+      "Ancap",
+      "Anarcho capitalist",
+      "Anarchocapitalism"
+    ],
+    "start": 1973,
+    "end": 1973,
+    "period": "1973 · For a New Liberty",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Anarcho-capitalists advocate private property and voluntary provision of services usually supplied by government. Murray Rothbard set out his account of courts and policing in For a New Liberty.",
+    "source": "https://cdn.mises.org/For%20a%20New%20Liberty%20The%20Libertarian%20Manifesto_3.pdf",
+    "image": {
+      "caption": "Economist Murray Rothbard, a leading writer on anarcho-capitalism.",
+      "credit": "Ludwig von Mises Institute",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Murray_Rothbard_Portrait.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "description": "Anarcho-capitalists advocate private ownership and voluntary provision of services such as courts and policing.",
+    "extremism": "unspecified",
+    "methods": [
+      "Voluntary association",
+      "Privatization"
+    ],
+    "goals": [
+      "Free markets",
+      "Individual liberty"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "christian-democracy",
+    "name": "Christian democracy",
+    "parent": "politics",
+    "aliases": [
+      "Christian democrat",
+      "Christian democrats"
+    ],
+    "start": 1801,
+    "end": 1900,
+    "period": "19th century · European Christian political movements",
+    "places": [
+      "Belgium",
+      "Germany",
+      "France",
+      "Italy",
+      "Netherlands",
+      "Austria",
+      "Switzerland"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Christian democratic movements drew on Christian social teaching to address industrial working conditions and participation in democratic government. Early movements organized across continental Europe.",
+    "source": "https://www.kas.de/c/document_library/get_file?groupId=252038&uuid=55536daf-5505-e7f2-cbf5-b484578b31b8",
+    "image": {
+      "caption": "Pope Leo XIII, whose 1891 encyclical Rerum Novarum influenced Christian democracy.",
+      "credit": "Braun et Compagnie",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Papa_Leone_XIII_(3x4_cropped).jpeg",
+      "licenseUrl": ""
+    },
+    "description": "Christian democrats draw on Christian social teaching to address working conditions, social responsibilities and participation in democratic government.",
+    "extremism": "unspecified",
+    "methods": [
+      "Elections",
+      "Legislation"
+    ],
+    "goals": [
+      "Social welfare",
+      "Democracy"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "popolarismo",
+    "name": "Popolarismo",
+    "parent": "christian-democracy",
+    "aliases": [
+      "Italian popularism",
+      "Sturzian popularism"
+    ],
+    "start": 1919,
+    "end": 1919,
+    "period": "1919 · Italian People’s Party",
+    "places": [
+      "Italy"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Luigi Sturzo’s current of Christian democracy called for a democratic party open to people of different faiths. His 1919 appeal launched the Italian People’s Party.",
+    "source": "https://media.sturzo.it/dm_0/sturzoxDamsBiblio019/Monografie/1_Sturzo_Luigi/1_Opera_Omnia/02_Seconda_serie_Saggi_Discorsi_Articoli/ILS041/STU_88_8498_131_X.pdf",
+    "image": {
+      "caption": "Luigi Sturzo, founder of the Italian People’s Party, in his Senate portrait.",
+      "credit": "Severino Crescente / senato.it",
+      "license": "CC BY 3.0 it",
+      "source": "https://commons.wikimedia.org/wiki/File:Luigi_Sturzo_senato.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.en"
+    },
+    "description": "Luigi Sturzo called for a democratic party inspired by Christian social thought and open to people of different faiths.",
+    "extremism": "unspecified",
+    "methods": [
+      "Party organizing",
+      "Elections"
+    ],
+    "goals": [
+      "Democracy",
+      "Civic participation"
+    ],
+    "roots": [
+      "Industrial Revolution"
+    ]
+  },
+  {
+    "id": "accelerationism",
+    "name": "Accelerationism",
+    "parent": "politics",
+    "aliases": [
+      "Accelerationist politics"
+    ],
+    "start": 1995,
+    "end": 1995,
+    "period": "1995 · Warwick research collective",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Accelerationists ask what happens when forces already transforming society, especially technology and capitalism, are pushed further. Its strands disagree over who should direct that change. The clue marks the emergence of the Cybernetic Culture Research Unit at the University of Warwick, one influential strand in a longer intellectual history.",
+    "source": "https://www.theguardian.com/world/2017/may/11/accelerationism-how-a-fringe-philosophy-predicted-the-future-we-live-in",
+    "image": {
+      "credit": "Fourfoureight",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Warwick_Arts_Centre,_University_of_Warwick,_Coventry_UK.jpg",
+      "caption": "The arts centre on the University of Warwick campus."
+    },
+    "description": "Accelerationists ask what happens when forces already transforming society, especially technology and capitalism, are pushed further. Its strands disagree over who should direct that change.",
+    "extremism": "unspecified",
+    "methods": [
+      "Research",
+      "Technological development"
+    ],
+    "goals": [
+      "Technological change"
+    ],
+    "roots": [
+      "Digital Revolution"
+    ]
+  },
+  {
+    "id": "effective-accelerationism",
+    "name": "Effective accelerationism",
+    "parent": "accelerationism",
+    "aliases": [
+      "e/acc",
+      "eacc",
+      "effective accelerationist"
+    ],
+    "start": 2022,
+    "end": 2022,
+    "period": "2022 · first e/acc writings",
+    "places": [
+      "Online"
+    ],
+    "regions": [
+      "Transnational"
+    ],
+    "summary": "Effective accelerationists favor faster development of technologies such as AI. They see competition and decentralized experimentation as ways to discover which technologies work. Pseudonymous writers introduced e/acc online in 2022. The origin clue follows that online launch.",
+    "source": "https://www.axios.com/2023/12/16/artificial-intelligence-silicon-valley-split",
+    "image": {
+      "credit": "Published by The New York Times",
+      "license": "Copyrighted photograph",
+      "licenseUrl": "",
+      "source": "https://static01.nyt.com/images/2023/12/10/business/00ROOSE-03/00ROOSE-03-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+      "caption": "An illuminated sign reads “ACCELERATE, or DIE.”"
+    },
+    "description": "Effective accelerationists favor faster development of technologies such as AI. They see competition and decentralized experimentation as ways to discover which technologies work.",
+    "extremism": "unspecified",
+    "methods": [
+      "Technological development",
+      "Advocacy"
+    ],
+    "goals": [
+      "Technological change",
+      "Competition"
+    ],
+    "roots": [
+      "Digital Revolution"
+    ]
+  },
+  {
+    "id": "left-accelerationism",
+    "name": "Left accelerationism",
+    "parent": "accelerationism",
+    "aliases": [
+      "Left accelerationist politics",
+      "L/acc"
+    ],
+    "start": 2013,
+    "end": 2013,
+    "period": "2013 · accelerationist manifesto",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Left accelerationists argue that the left should put automation and large-scale economic planning to work for collective ends. Nick Srnicek and Alex Williams set out this program in their 2013 manifesto.",
+    "source": "https://criticallegalthinking.com/2013/05/14/accelerate-manifesto-for-an-accelerationist-politics/",
+    "image": {
+      "credit": "KUKA Roboter GmbH, Bachmann",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Automation_of_foundry_with_robot.jpg",
+      "caption": "Industrial robots handle metal casting in a foundry."
+    },
+    "description": "Left accelerationists argue that the left should put automation and large-scale economic planning to work for collective ends.",
+    "extremism": "unspecified",
+    "methods": [
+      "Technological development",
+      "Research"
+    ],
+    "goals": [
+      "Technological change",
+      "Social ownership"
+    ],
+    "roots": [
+      "Digital Revolution"
+    ]
+  },
+  {
+    "id": "ecomodernism",
+    "name": "Ecomodernism",
+    "parent": "green-politics",
+    "aliases": [
+      "Eco-modernism",
+      "Ecomodernist movement"
+    ],
+    "start": 2015,
+    "end": 2015,
+    "period": "2015 · An Ecomodernist Manifesto",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Ecomodernists argue that cities, high-yield agriculture and abundant clean energy can improve living standards while leaving more land for nature. An international group articulated this approach in a manifesto published by the US-based Breakthrough Institute.",
+    "source": "https://thebreakthrough.org/articles/an-ecomodernist-manifesto",
+    "image": {
+      "credit": "Cuhlik",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:PaloVerdeNuclearGeneratingStation.jpg",
+      "caption": "Palo Verde Nuclear Generating Station in Arizona. Nuclear power is one energy source discussed by ecomodernists."
+    },
+    "description": "Ecomodernists argue that cities, high-yield agriculture and abundant clean energy can improve living standards while leaving more land for nature.",
+    "extremism": "unspecified",
+    "methods": [
+      "Technological development",
+      "Advocacy"
+    ],
+    "goals": [
+      "Ecological protection",
+      "Technological change"
+    ],
+    "roots": []
+  },
+  {
+    "id": "pirate-politics",
+    "name": "Pirate politics",
+    "parent": "politics",
+    "aliases": [
+      "Pirate movement",
+      "Pirate Party",
+      "Pirate parties"
+    ],
+    "start": 2006,
+    "end": 2006,
+    "period": "2006 · first Pirate Party",
+    "places": [
+      "Sweden"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Pirate parties campaign for digital privacy, access to information and changes to copyright law. Rick Falkvinge launched the first Pirate Party in Sweden in 2006. The name subsequently spread to parties in other countries.",
+    "source": "https://time.com/4542109/iceland-pirate-party-election/",
+    "image": {
+      "credit": "Helena Augustsson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Rick_Falkvinge_(publicity_photo_2013-1_portrait).jpg",
+      "caption": "Rick Falkvinge, founder of the Swedish Pirate Party."
+    },
+    "description": "Pirate parties campaign for digital privacy, access to information and changes to copyright law.",
+    "extremism": "unspecified",
+    "methods": [
+      "Elections",
+      "Legislation"
+    ],
+    "goals": [
+      "Civil liberties",
+      "Access to knowledge"
+    ],
+    "roots": [
+      "Digital Revolution"
+    ]
+  },
+  {
+    "id": "monarchism",
+    "name": "Monarchism",
+    "parent": "politics",
+    "aliases": [
+      "Royalism",
+      "Monarchist",
+      "Royalist"
+    ],
+    "start": 1649,
+    "end": 1649,
+    "period": "1649 · publication of Eikon Basilike",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Monarchists favor keeping or restoring a crown as the enduring head of state. They differ over how much power the monarch should exercise personally. The clue follows a royalist landmark in a much older tradition. Eikon Basilike presented Charles I as a pious king shortly after his execution.",
+    "source": "https://www.rct.uk/collection/conservation/book-conservation-the-eikon-basilike",
+    "image": {
+      "credit": "William Marshall",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Title_page_Eikon_Basilike_1649_(cropped).jpg",
+      "caption": "Frontispiece of Eikon Basilike, depicting Charles I at prayer."
+    },
+    "description": "Monarchists favor keeping or restoring a crown as the enduring head of state. They differ over how much power the monarch should exercise personally.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy"
+    ],
+    "goals": [
+      "Continuity",
+      "Monarchy"
+    ],
+    "roots": [
+      "Reformation"
+    ]
+  },
+  {
+    "id": "absolute-monarchism",
+    "name": "Absolute monarchism",
+    "parent": "monarchism",
+    "aliases": [
+      "Absolute monarchy",
+      "Royal absolutism",
+      "Absolutism"
+    ],
+    "start": 1709,
+    "end": 1709,
+    "period": "1709 · publication of Bossuet’s Politics",
+    "places": [
+      "France"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Absolute monarchists place final governing authority in the sovereign. A ruler may have moral or religious duties while answering to no elected assembly. The year marks the posthumous publication of Jacques-Bénigne Bossuet’s defense of royal authority.",
+    "source": "https://media.bloomsbury.com/rep/files/primary-source-47-bossuet.pdf",
+    "image": {
+      "credit": "Hyacinthe Rigaud",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques-B%C3%A9nigne_Bossuet_1.PNG",
+      "caption": "Jacques-Bénigne Bossuet, painted by Hyacinthe Rigaud."
+    },
+    "description": "Absolute monarchists place final governing authority in the sovereign. A ruler may have moral or religious duties while answering to no elected assembly.",
+    "extremism": "unspecified",
+    "methods": [
+      "Advocacy"
+    ],
+    "goals": [
+      "Monarchy",
+      "Centralized power"
+    ],
+    "roots": [
+      "Reformation"
+    ]
+  },
+  {
+    "id": "constitutional-monarchism",
+    "name": "Constitutional monarchism",
+    "parent": "monarchism",
+    "aliases": [
+      "Constitutional monarchy",
+      "Limited monarchy"
+    ],
+    "start": 1689,
+    "end": 1689,
+    "period": "1689 · English Bill of Rights",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Constitutional monarchists retain a crown while placing its powers under constitutional rules. Elected representatives can govern under a hereditary head of state. The English Bill of Rights restricted royal powers, including the power to suspend laws without Parliament’s consent.",
+    "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/",
+    "image": {
+      "credit": "Sodacan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_England_(1689%E2%80%931694).svg",
+      "caption": "The English royal arms used by William III and Mary II."
+    },
+    "description": "Constitutional monarchists retain a crown while placing its powers under constitutional rules. Elected representatives can govern under a hereditary head of state.",
+    "extremism": "unspecified",
+    "methods": [
+      "Legislation",
+      "Institutional reform"
+    ],
+    "goals": [
+      "Monarchy",
+      "Limited government"
+    ],
+    "roots": [
+      "Reformation"
+    ]
+  },
+  {
+    "id": "democracy",
+    "name": "Democracy",
+    "parent": "politics",
+    "aliases": [
+      "Democratic government",
+      "Popular rule"
+    ],
+    "start": -508,
+    "end": -507,
+    "period": "508–507 BCE · reforms of Cleisthenes",
+    "places": [
+      "Greece"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Democrats hold that political authority belongs to the people. They disagree over which decisions citizens should make themselves and which they should entrust to representatives. The clue uses Cleisthenes’ reorganization of the citizen body at Athens, one milestone in the development of Athenian democracy. Citizenship excluded women, enslaved people and resident foreigners.",
+    "source": "https://academic.oup.com/reference/62365/reference-article-abstract/554636006",
+    "image": {
+      "credit": "Tomisti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pnyx_Bema_2.jpg",
+      "caption": "The speaker’s platform on the Pnyx, a meeting place of the Athenian assembly."
+    },
+    "description": "Democrats hold that political authority belongs to the people. They disagree over which decisions citizens should make themselves and which they should entrust to representatives.",
+    "extremism": "unspecified",
+    "methods": [
+      "Civic participation",
+      "Institutional reform"
+    ],
+    "goals": [
+      "Democracy",
+      "Self-government"
+    ],
+    "roots": [
+      "Classical antiquity"
+    ]
+  },
+  {
+    "id": "direct-democracy",
+    "name": "Direct democracy",
+    "parent": "democracy",
+    "aliases": [
+      "Pure democracy"
+    ],
+    "start": 1891,
+    "end": 1891,
+    "period": "1891 · Swiss federal popular initiative",
+    "places": [
+      "Switzerland"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Direct democrats favor citizens voting on public decisions themselves. Initiatives and referendums let voters decide particular measures even where a legislature also exists. Switzerland introduced the federal popular initiative for partial constitutional revisions in 1891, a modern milestone in a much older practice.",
+    "source": "https://www.bk.admin.ch/dam/en/sd-web/KYXe43NjDhNT/The%20Swiss%20Confederation.%20A%20brief%20guide%202026.pdf",
+    "image": {
+      "credit": "Marc Schlumpf, www.icarus-design.ch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus,_2009.jpg",
+      "caption": "An open-air cantonal assembly in Glarus, Switzerland."
+    },
+    "description": "Direct democrats favor citizens voting on public decisions themselves. Initiatives and referendums let voters decide particular measures even where a legislature also exists.",
+    "extremism": "unspecified",
+    "methods": [
+      "Civic participation",
+      "Referendums"
+    ],
+    "goals": [
+      "Democracy",
+      "Self-government"
+    ],
+    "roots": [
+      "Classical antiquity"
+    ]
+  },
+  {
+    "id": "representative-democracy",
+    "name": "Representative democracy",
+    "parent": "democracy",
+    "aliases": [
+      "Indirect democracy",
+      "Representative government"
+    ],
+    "start": 1861,
+    "end": 1861,
+    "period": "1861 · Mill’s Considerations on Representative Government",
+    "places": [
+      "England"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "summary": "Citizens elect representatives to deliberate and make public decisions on their behalf. Elections give voters a recurring opportunity to replace those representatives. The clue dates John Stuart Mill’s published defense of representative government. Representative institutions existed well before his book.",
+    "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/234/Mill_0223-19_EBk_v6.0.pdf",
+    "image": {
+      "credit": "London Stereoscopic Company",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+      "caption": "John Stuart Mill, author of Considerations on Representative Government."
+    },
+    "description": "Citizens elect representatives to deliberate and make public decisions on their behalf. Elections give voters a recurring opportunity to replace those representatives.",
+    "extremism": "unspecified",
+    "methods": [
+      "Elections",
+      "Legislation"
+    ],
+    "goals": [
+      "Democracy",
+      "Self-government"
+    ],
+    "roots": [
+      "Enlightenment"
+    ]
+  },
+  {
+    "id": "participatory-democracy",
+    "name": "Participatory democracy",
+    "parent": "democracy",
+    "aliases": [
+      "Participative democracy"
+    ],
+    "start": 1962,
+    "end": 1962,
+    "period": "1962 · Port Huron Statement",
+    "places": [
+      "United States"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "summary": "Participatory democrats want people to help shape decisions that affect their daily lives. Local assemblies and participatory budgeting can give residents a continuing role between elections. Students for a Democratic Society made participatory democracy central to the Port Huron Statement in Michigan.",
+    "source": "https://public.websites.umich.edu/rneuman/paradox/porthuron1962.pdf",
+    "image": {
+      "credit": "California State Senate",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Hayden,_Senator,_23rd_Senatorial_District.jpg",
+      "caption": "Tom Hayden, who drafted the Port Huron Statement."
+    },
+    "description": "Participatory democrats want people to help shape decisions that affect their daily lives. Local assemblies and participatory budgeting can give residents a continuing role between elections.",
+    "extremism": "unspecified",
+    "methods": [
+      "Civic participation",
+      "Local assemblies",
+      "Community organizing"
+    ],
+    "goals": [
+      "Democracy",
+      "Civic participation"
+    ],
+    "roots": []
+  }
+]

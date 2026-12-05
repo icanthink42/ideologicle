@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Follow the branches and guess the daily political ideology in six tries.">
+  <title>Ideologicle · Daily ideology puzzle</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23233249'/%3E%3Cpath d='M9 24V8m0 11c8 0 14-2 14-11' stroke='%2397c1ff' fill='none' stroke-width='3'/%3E%3Cg fill='%2397c1ff'%3E%3Ccircle cx='9' cy='8' r='4'/%3E%3Ccircle cx='23' cy='8' r='4'/%3E%3Ccircle cx='9' cy='24' r='4'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/game.js"></script>
+</head>
+<body>
+  <main id="workspace">
+    <div class="game">
+      <div class="page-heading">
+        <header class="masthead">
+          <h1>Ideologicle</h1>
+          <time id="date"></time>
+          <p id="countdown" class="reset-countdown" role="timer"></p>
+          <button id="help-open" type="button" aria-label="How to play" title="How to play" aria-haspopup="dialog" aria-controls="help"><span aria-hidden="true">?</span></button>
+        </header>
+        <nav class="game-modes" aria-label="Game mode">
+          <a href="/" id="daily">Daily</a>
+          <a href="/?mode=endless" id="endless">Endless</a>
+        </nav>
+      </div>
+      <section class="board" aria-labelledby="title">
+        <header class="game-info">
+          <h2 id="title">Daily ideology puzzle</h2>
+          <span id="used"></span>
+        </header>
+        <div id="tree-view" role="region" aria-label="Ideology flame graph" aria-describedby="tree-instructions" tabindex="0">
+          <div id="tree"></div>
+        </div>
+        <div class="graph-footer">
+          <p id="tree-note">Scroll or pinch to zoom. Drag to pan.</p>
+          <div class="tree-tools" role="group" aria-label="Tree controls">
+            <label class="tree-filter"><input id="hide-eliminated" type="checkbox"> Hide eliminated</label>
+            <button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out (−)" disabled>−</button>
+            <output id="zoom-level" aria-label="Zoom level" aria-live="off">100%</output>
+            <button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in (+)">+</button>
+            <button id="tree-reset" type="button" disabled>Full tree</button>
+          </div>
+        </div>
+        <section class="timeline" aria-labelledby="time-title">
+          <div class="time-heading"><h3 id="time-title">Emergence timeline</h3><span id="time-detail"></span></div>
+          <div class="time-track">
+            <div id="time-band" aria-hidden="true"><span id="time-window"></span></div>
+            <input id="time-cursor" type="range" min="0" max="0" value="0" step="1" aria-label="Explore emergence years">
+          </div>
+          <div id="time-axis" aria-hidden="true"></div>
+        </section>
+      </section>
+      <div class="round">
+        <form id="guess-form">
+          <label for="guess">Search ideologies</label>
+          <div class="controls">
+            <input id="guess" name="guess" type="text" maxlength="100" autocomplete="off" autocapitalize="none" placeholder="Ideology or movement" role="combobox" aria-autocomplete="list" aria-controls="options" aria-expanded="false" disabled>
+            <button type="submit" id="submit" disabled>Guess</button>
+          </div>
+          <ul id="options" role="listbox" aria-label="Matching ideologies" hidden></ul>
+        </form>
+        <p class="hint" id="hint" role="status">Loading today’s puzzle…</p>
+        <button type="button" class="next-round" id="retry" hidden>Retry</button>
+        <button type="button" class="next-round" id="next" hidden>Next ideology</button>
+        <button type="button" class="next-round" id="show-result" aria-haspopup="dialog" aria-controls="reveal" hidden>View result</button>
+        <div class="history-scroll">
+        <table class="history" hidden aria-label="Guess history">
+          <caption>Tap a heading for possible clues or a tile for its details.</caption>
+          <thead><tr><th scope="col">Ideology</th><th scope="col"><button type="button" data-guide="Tree clue" aria-haspopup="dialog" aria-controls="clue-guide">Tree clue</button></th><th scope="col"><button type="button" data-guide="Emergence" aria-haspopup="dialog" aria-controls="clue-guide">Emergence</button></th><th scope="col"><button type="button" data-guide="Origin" aria-haspopup="dialog" aria-controls="clue-guide">Origin</button></th><th scope="col"><button type="button" data-guide="Extremism" aria-haspopup="dialog" aria-controls="clue-guide">Extremism</button></th><th scope="col"><button type="button" data-guide="Method" aria-haspopup="dialog" aria-controls="clue-guide">Method</button></th><th scope="col"><button type="button" data-guide="Goal" aria-haspopup="dialog" aria-controls="clue-guide">Goal</button></th><th scope="col"><button type="button" data-guide="Roots" aria-haspopup="dialog" aria-controls="clue-guide">Roots</button></th></tr></thead>
+          <tbody id="history"></tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+    <aside id="reference" aria-labelledby="reference-title" inert>
+      <div class="reference-body">
+        <button id="reference-close" type="button" aria-label="Close ideology details">← Back to game</button>
+        <h2 id="reference-title"></h2>
+        <figure>
+          <img id="reference-image" alt="">
+          <figcaption>
+            <details class="image-credit"><summary>Caption and credit</summary><span id="image-caption"></span> <span id="image-credit"></span></details>
+          </figcaption>
+        </figure>
+        <p id="reference-summary"></p>
+        <a id="reference-source" target="_blank" rel="noopener noreferrer">Historical reference ↗</a>
+      </div>
+    </aside>
+  </main>
+  <div id="tile-tip" role="tooltip" hidden></div>
+  <dialog id="reveal" aria-labelledby="result-name" aria-describedby="result-score">
+    <div class="dialog-head">
+      <p class="result-title" id="result-score"></p>
+      <form method="dialog"><button class="close" aria-label="Close result" autofocus>×</button></form>
+    </div>
+    <h2 id="result-name"></h2>
+    <figure class="result-photo">
+      <img id="result-image" alt="">
+      <figcaption><details class="image-credit"><summary>Image credit</summary><span id="result-credit"></span></details></figcaption>
+    </figure>
+    <div id="result-details"></div>
+    <button type="button" id="copy-result" class="next-round">Copy result</button>
+    <p id="copy-status" role="status"></p>
+    <textarea id="share-text" readonly hidden rows="6" aria-label="Result to copy"></textarea>
+    <button type="button" class="next-round" id="result-next" hidden>Next ideology</button>
+  </dialog>
+  <dialog id="clue-guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h2 id="guide-title"></h2><form method="dialog"><button class="close" aria-label="Close clue guide" autofocus>×</button></form></div>
+    <p id="guide-description"></p>
+    <div id="guide-values"></div>
+  </dialog>
+  <dialog id="help" aria-labelledby="help-title"><div class="dialog-head"><h2 id="help-title">How to play</h2><form method="dialog"><button class="close" aria-label="Close instructions">×</button></form></div>
+    <p>Find the hidden ideology in six guesses. Select a tree bar or enter a name to see its image and description. To submit your selection, press <strong>Guess</strong>. Both broad families like socialism and specific movements like Maoism can be answers.</p>
+    <h3>Follow the tree</h3>
+    <p id="tree-instructions">Scroll or pinch over the tree to zoom around a point. Drag to pan, or focus the tree and use the arrow keys. The + and − keys zoom, and Home fits the full tree.</p>
+    <p>Each layer goes one level deeper. A bar spans the branches beneath it. Select a branch to zoom in, or select a higher bar to zoom back out. A check marks a shared path and a gray bar with a cross marks a ruled-out branch.</p>
+    <p>Hide eliminated removes branches ruled out by your tree clues from the graph and search. Ancestors stay visible so you can follow the remaining paths.</p>
+    <p><strong>Go narrower</strong> means the answer sits below your guess. <strong>Go broader</strong> means one of its ancestors is the answer. <strong>Switch branch</strong> means the answer is elsewhere in the tree.</p>
+    <p>Guess liberalism to test its whole family. If the answer is social liberalism, you’ll get “Go deeper.” Guess classical liberalism instead and you’ll get “Switch branch,” leaving its sibling branches in play.</p>
+    <h3>Read the clues</h3>
+    <p><strong>Emergence</strong> compares historical periods. Earlier and later point toward the answer. Overlapping ranges count as a match. The timeline uses a linear year scale. It starts gray. After a guess, green spans the earliest to latest years among periods that fit every emergence clue. The span includes gaps between those periods. Red falls outside that window. Tap the timeline or use the arrow keys to inspect a year.</p>
+    <p><strong>Origin</strong> compares the recorded places where each movement emerged, then their wider regions. Some movements have several places of origin.</p>
+    <p><strong>Extremism</strong> compares the movements’ positions on political violence. The game uses three categories. A movement can advocate political violence, reject it as a principle, or have no single stated position. Each guess shows whether its category matches the answer.</p>
+    <p><strong>Method</strong> compares how movements pursue change. <strong>Goal</strong> compares what they seek to achieve. Each tile names one shared tag or shows “No overlap.” Tap it to see all the tags recorded for your guess and every match.</p>
+    <p><strong>Roots</strong> compares major historical currents. Each ideology keeps its own roots and inherits every root along its tree path. For example, Romanticism flows from Fascism through Nazism to Neo-Nazism. An ideology can draw on an earlier current or develop in reaction to it. A match names one shared influence. Tap it to see all matches. “Unclear” means at least one entry lacks a documented root.</p>
+    <p class="help-foot">Daily resets at midnight Pacific. Endless shuffles the catalog into six-guess rounds. Each entry has one path for scoring.</p>
+  </dialog>
+</body></html>
