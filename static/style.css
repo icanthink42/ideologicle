@@ -322,12 +322,13 @@ figcaption { color: var(--muted); font-size: .8rem; line-height: 1.45; }
   .history .full-heading { display: none; }
   .history .compact-heading { display: inline; }
   .history tbody tr { margin-bottom: .4rem; }
-  .history tbody th, .history .unused td:first-child {
+  .history tbody th {
     grid-column: 1 / -1; background: transparent; border: 0; text-align: left;
   }
   .history .history-entry { position: static; width: auto; padding: .2rem 0; display: block; text-align: left; font-size: .8rem; }
   .history th.match .history-entry { color: #86dba7; }
-  .history .unused td:first-child { padding-block: .1rem; }
+  .history .unused td:first-child { display: grid; place-items: center; aspect-ratio: 1; }
+  .history .unused td:nth-child(2) { display: none; }
   .history .tile-face span { display: none; }
   .history .tile-face svg { width: 50%; height: 50%; }
   .history thead button { min-height: 2.25rem; }
