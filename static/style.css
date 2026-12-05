@@ -186,8 +186,8 @@ input::placeholder { color: var(--muted); }
 #options small { color: var(--muted); margin-left: .6rem; }
 .hint { margin: .55rem auto; text-align: center; }
 .hint:empty { display: none; }
-.history-scroll { overflow-x: auto; max-width: 100%; }
-.history { width: min(100%, 44rem); min-width: 32rem; margin: 1.5rem auto 0; border-spacing: .22rem; table-layout: fixed; text-align: center; }
+.history-scroll { max-width: 100%; }
+.history { width: min(100%, 44rem); margin: 1.5rem auto 0; border-spacing: .22rem; table-layout: fixed; text-align: center; }
 .history caption { color: var(--muted); font-size: .8rem; padding-bottom: .4rem; }
 .history thead th { color: var(--muted); font-size: clamp(.64rem, 2.5vw, .8rem); padding: .3rem 0; }
 .history thead th:first-child { width: 20%; }
@@ -312,3 +312,23 @@ figcaption { color: var(--muted); font-size: .8rem; line-height: 1.45; }
 .history thead button:hover { color: var(--accent); }
 #guide-values ul { columns: 2 10rem; padding: 0; margin: .75rem 0 0; list-style: none; }
 #guide-values li { break-inside: avoid; padding-block: .2rem; }
+
+.compact-heading { display: none; }
+@media (max-width: 34rem) {
+  .round { min-width: 0; }
+  .history, .history caption, .history thead, .history tbody { display: block; }
+  .history tr { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+  .history thead th:first-child { display: none; }
+  .history .full-heading { display: none; }
+  .history .compact-heading { display: inline; }
+  .history tbody tr { margin-bottom: .4rem; }
+  .history tbody th, .history .unused td:first-child {
+    grid-column: 1 / -1; background: transparent; border: 0; text-align: left;
+  }
+  .history .history-entry { position: static; width: auto; padding: .2rem 0; display: block; text-align: left; font-size: .8rem; }
+  .history th.match .history-entry { color: #86dba7; }
+  .history .unused td:first-child { padding-block: .1rem; }
+  .history .tile-face span { display: none; }
+  .history .tile-face svg { width: 50%; height: 50%; }
+  .history thead button { min-height: 2.25rem; }
+}
